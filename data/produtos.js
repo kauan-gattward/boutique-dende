@@ -39,8 +39,8 @@
       imagens: img("assets/post05.jpg", "Body floral azul e kimono leve, foto do Instagram da Boutique Dendê"),
       descricao: "Body de alças com estampa floral em azul e verde, o mesmo look do kimono leve. A marca Feline aparece na foto publicada pela loja.",
       variacoes: [
-        V("Azul", "#2F7C86", T(3, 4, 2, 1, 0)),
-        V("Verde-água", "#7EAE90", T(2, 3, 1, 0, 1))
+        V("Azul", "#2F7C86", T(3, 4, 6, 5, 4)),
+        V("Verde-água", "#7EAE90", T(6, 3, 5, 4, 5))
       ]
     },
     {
@@ -55,7 +55,7 @@
       imagens: img("assets/post05.jpg", "Kimono leve estampado sobre o body, foto do Instagram da Boutique Dendê"),
       descricao: "Kimono aberto e leve da mesma foto do body floral, para sobrepor o maiô ou o biquíni nos dias de sol.",
       variacoes: [
-        V("Estampa", "#C4A574", T(2, 3, 2, undefined, undefined))
+        V("Estampa", "#C4A574", T(6, 3, 2, undefined, undefined))
       ]
     },
     {
@@ -83,7 +83,7 @@
       imagens: img("assets/post08.jpg", "Biquíni tomara que caia estampado com saia amarração, foto do Instagram da Boutique Dendê"),
       descricao: "Top tomara que caia de estampa listrada e paisley, o biquíni da foto da saia de amarrar.",
       variacoes: [
-        V("Estampa", "#C4A574", T(2, 2, 2))
+        V("Estampa", "#C4A574", T(6, 6, 6))
       ]
     },
     {
@@ -98,7 +98,7 @@
       descricao: "Biquíni de listras com amarração na lateral, da foto da camisa estampada aberta.",
       variacoes: [
         V("Listrado", "#8E5A4A", T(3, 4, 0)),
-        V("Marinho", "#1E2A44", T(1, 2, 2))
+        V("Marinho", "#1E2A44", T(5, 6, 6))
       ]
     },
     {
@@ -112,7 +112,7 @@
       imagens: img("assets/post09.jpg", "Looks brancos de vestido curto e conjunto com recorte, foto do Instagram da Boutique Dendê"),
       descricao: "Vestido curto branco de alças finas, um dos looks brancos do mosaico publicado pela loja.",
       variacoes: [
-        V("Branco", "#F7F4EF", T(3, 3, 2, 2, 1))
+        V("Branco", "#F7F4EF", T(3, 3, 6, 6, 1))
       ]
     },
     {
@@ -126,7 +126,7 @@
       imagens: img("assets/post08.jpg", "Saída de praia listrada amarrada na cintura, foto do Instagram da Boutique Dendê"),
       descricao: "Saída listrada para ir da praia ao jantar, no espírito da coleção Resort.",
       variacoes: [
-        V("Estampa", "#C4A574", T(2, 4, 2))
+        V("Estampa", "#C4A574", T(6, 4, 6))
       ]
     },
     {
@@ -140,8 +140,8 @@
       imagens: img("assets/post08.jpg", "Saia longa amarrada com listras e estampa, foto do Instagram da Boutique Dendê"),
       descricao: "Saia longa de amarrar na cintura, com listras e arabescos. A mesma foto também ilustra a saída e o biquíni, de propósito neste catálogo de exemplo.",
       variacoes: [
-        V("Estampa", "#C4A574", T(2, 3, 1)),
-        V("Marinho", "#1E2A44", T(1, 2, 2))
+        V("Estampa", "#C4A574", T(6, 3, 1)),
+        V("Marinho", "#1E2A44", T(5, 6, 6))
       ]
     },
     {
@@ -155,7 +155,7 @@
       imagens: img("assets/post12.jpg", "Camisa estampada aberta sobre biquíni, foto do Instagram da Boutique Dendê"),
       descricao: "Camisa ampla de mangas longas, estampa de paisley e listras, para usar aberta por cima do biquíni.",
       variacoes: [
-        V("Estampa", "#C4A574", T(2, 3, 2, undefined, 1))
+        V("Estampa", "#C4A574", T(6, 3, 6, undefined, 5))
       ]
     },
     {
@@ -170,8 +170,8 @@
       imagens: img("assets/post07.jpg", "Look branco de cropped e saia longa nas ruas de pedra, foto do Instagram da Boutique Dendê"),
       descricao: "Cropped de alças e saia longa branca, o look das ruas de pedra. Foto de referência do hero da landing.",
       variacoes: [
-        V("Branco", "#F7F4EF", T(2, 3, 2, 1, 0)),
-        V("Off-white", "#F3E6D4", T(1, 2, 1, 0, 0))
+        V("Branco", "#F7F4EF", T(6, 3, 6, 5, 4)),
+        V("Off-white", "#F3E6D4", T(5, 6, 5, 4, 4))
       ]
     },
     {
@@ -185,7 +185,7 @@
       imagens: img("assets/post09.jpg", "Vestido branco curto com recorte na cintura, foto do Instagram da Boutique Dendê"),
       descricao: "Vestido branco curto com recorte na cintura, outro dos looks brancos do mosaico da loja.",
       variacoes: [
-        V("Branco", "#F7F4EF", T(2, 3, 1))
+        V("Branco", "#F7F4EF", T(6, 3, 1))
       ]
     },
     {
@@ -200,7 +200,7 @@
       imagens: img("assets/post04.jpg", "Vestido branco curto com renda e bolsa de palha, foto do Instagram da Boutique Dendê"),
       descricao: "Vestido curto evasê com corpo de renda e manga leve. A bolsa de palha da mesma foto está listada à parte, nos acessórios.",
       variacoes: [
-        V("Off-white", "#F3E6D4", T(2, 2, 2, 1, 1))
+        V("Off-white", "#F3E6D4", T(6, 6, 6, 1, 5))
       ]
     },
     {
@@ -215,8 +215,8 @@
       imagens: img("assets/post01.jpg", "Vestido longo com listras em tons de terra, foto do Instagram da Boutique Dendê"),
       descricao: "Vestido longo de alças com listras verticais em terracota, pêssego e azul. Uma das fotos de look da loja.",
       variacoes: [
-        V("Terracota", "#C4623A", T(2, 3, 2, 1, 0)),
-        V("Areia", "#E6D2B0", T(1, 2, 1, 0, 0))
+        V("Terracota", "#C4623A", T(6, 3, 6, 5, 4)),
+        V("Areia", "#E6D2B0", T(5, 6, 5, 4, 4))
       ]
     },
     {
@@ -231,7 +231,7 @@
       imagens: img("assets/post06.jpg", "Vestido longo listrado com babados, foto do Instagram da Boutique Dendê"),
       descricao: "Vestido longo de alças com listras em tijolo e babados na cintura, usado com a bolsa rede.",
       variacoes: [
-        V("Tijolo", "#A84832", T(2, 3, 0, 0, 1))
+        V("Tijolo", "#A84832", T(6, 3, 4, 4, 5))
       ]
     },
     {
@@ -246,8 +246,8 @@
       imagens: img("assets/post10.jpg", "Vestido longo listrado em azul-marinho no interior da loja, foto do Instagram da Boutique Dendê"),
       descricao: "Vestido longo listrado em marinho e branco, fotografado dentro da Boutique Dendê, com o chapéu de palha.",
       variacoes: [
-        V("Marinho", "#1E2A44", T(2, 3, 2, 1, 1)),
-        V("Branco", "#F7F4EF", T(1, 1, 2, 0, 0))
+        V("Marinho", "#1E2A44", T(6, 3, 6, 5, 5)),
+        V("Branco", "#F7F4EF", T(5, 5, 6, 4, 4))
       ]
     },
     {
@@ -263,8 +263,8 @@
       imagens: img("assets/post11.jpg", "Decote listrado e colar com pingente dourado, foto do Instagram da Boutique Dendê"),
       descricao: "Vestido de listras navy e off-white. A foto do Instagram traz a marca Dress To. O colar da mesma imagem está em Acessórios.",
       variacoes: [
-        V("Marinho", "#1E2A44", T(2, 3, 2)),
-        V("Off-white", "#F3E6D4", T(1, 2, 1))
+        V("Marinho", "#1E2A44", T(6, 3, 6)),
+        V("Off-white", "#F3E6D4", T(5, 6, 5))
       ]
     },
     {
@@ -278,7 +278,7 @@
       imagens: img("assets/post02.jpg", "Conjunto terracota de manga longa, foto do Instagram da Boutique Dendê"),
       descricao: "Conjunto em terracota de manga longa e calça reta, num dos registros de bastidor publicados pela loja.",
       variacoes: [
-        V("Terracota", "#C4623A", T(1, 2, 2, undefined, 1))
+        V("Terracota", "#C4623A", T(1, 6, 6, undefined, 5))
       ]
     },
     {
