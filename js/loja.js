@@ -488,7 +488,8 @@
           '<p><a data-maps href="' + esc(CFG.local.maps) + '" target="_blank" rel="noopener">Abrir no Google Maps</a><br>' +
           '<a data-ig href="' + esc(CFG.instagramUrl) + '" target="_blank" rel="noopener">' + esc(CFG.instagramHandle) + "</a></p></div>" +
       "</div><div class=\"envolve rodape-base\"><small>© <span id=\"ano\"></span> Boutique Dendê. Todos os direitos reservados.</small>" +
-      "<small>Protótipo de loja para validação. Catálogo de exemplo. Nenhum pedido é cobrado.</small></div></footer>";
+      "<small>Protótipo de loja para validação. Catálogo de exemplo. Nenhum pedido é cobrado.</small>" +
+      "<small><a class=\"link-admin\" href=\"admin/\">Área da loja</a></small></div></footer>";
   }
 
   function htmlExtras() {

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /boutique-dende-loja/admin/

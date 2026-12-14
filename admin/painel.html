@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://viacep.com.br; frame-src https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#8E2F2A">
+<title>Painel · demonstração • Boutique Dendê</title>
+<link rel="icon" href="../assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="painel" data-pagina="painel">
+<p class="faixa-demo">Demonstração · dados de exemplo</p>
+<header class="topo-admin">
+  <a class="marca" href="../index.html"><img src="../assets/logo.jpg" alt="" width="40" height="40"><span>Dendê</span></a>
+  <button type="button" class="btn ghost menu-admin" id="abre-menu-admin" aria-expanded="false" aria-controls="menu-admin">Menu</button>
+  <button type="button" class="btn" id="adicionar-peca">Adicionar peça</button>
+  <button type="button" class="btn ghost" id="sair">Sair</button>
+</header>
+<div class="admin-shell">
+  <nav class="admin-side" id="menu-admin" aria-label="Painel">
+    <a href="#resumo">Resumo</a>
+    <a href="#grafico">Vendas</a>
+    <a href="#estoque">Estoque</a>
+    <a href="#pedidos">Pedidos</a>
+  </nav>
+  <main>
+    <section id="resumo" class="painel-bloco"><h1>Painel</h1><div class="cards" id="cards"></div></section>
+    <section id="grafico" class="painel-bloco"><h2>Vendas de exemplo</h2><div class="grafico" id="grafico-caixa"></div></section>
+    <section id="estoque" class="painel-bloco">
+      <h2>Estoque do catálogo de exemplo</h2>
+      <div class="ferramentas">
+        <label class="campo" style="margin:0;flex:1 1 180px"><span class="sr">Buscar peça</span><input id="busca-estoque" type="search" placeholder="Buscar por nome" aria-label="Buscar peça pelo nome"></label>
+        <label class="campo" style="margin:0"><span class="sr">Coleção</span><select id="filtro-colecao" aria-label="Filtrar por coleção"></select></label>
+      </div>
+      <div class="tabela-wrap" id="tabela"></div>
+    </section>
+    <section id="pedidos" class="painel-bloco"><h2>Pedidos recentes de exemplo</h2><div class="lista-pedidos" id="lista-pedidos"></div></section>
+  </main>
+</div>
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-hidden="true">
+  <div class="modal-caixa">
+    <button type="button" class="fechar" id="fecha-modal" aria-label="Fechar">×</button>
+    <p class="sobretitulo">Demonstração</p>
+    <h2 id="modal-titulo"></h2>
+    <p class="aviso-demo" id="modal-aviso"></p>
+    <p><button type="button" class="btn" id="fechar-modal-acao">Fechar</button></p>
+  </div>
+</div>
+<script src="../config.js"></script>
+<script src="../data/produtos.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

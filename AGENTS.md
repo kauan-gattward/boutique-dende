@@ -9,3 +9,4 @@ A branch `main` é a landing no ar. Não altere `main`. O protótipo fica em `lo
 - Preços, prazos, estoque, políticas e parcelamento são exemplo. Páginas jurídicas levam o aviso "Modelo / exemplo, não é documento jurídico final".
 - Frete simulado não usa a marca de uma transportadora nem preço real de tabela. A tabela editável está em `config.js` (`freteTabela`).
 - Carrinho e frete escolhido ficam no `localStorage` deste navegador. Nada é enviado a um backend da loja.
+- A área `admin/` é só demonstração: sem senha, sem gravação, `noindex`, dados de estoque lidos do catálogo de exemplo e desenhados com `textContent`.

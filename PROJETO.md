@@ -183,6 +183,17 @@ Na Nuvemshop o frete deixa de ser esta tabela:
 
 O CEP no protótipo chama o ViaCEP para mostrar cidade e UF e preencher a rua. Se a consulta falhar, a UF é estimada pela faixa numérica e o cálculo continua. CEP inexistente não gera frete.
 
+### Área da loja (demonstração)
+
+O link discreto **Área da loja**, no rodapé, abre `admin/`. É uma vitrine do painel para a conversa com Tay e Dulce. Não há senha, não há gravação e não há pedido real.
+
+- A entrada é o botão **Entrar como demonstração**. Uma flag em `sessionStorage` libera `admin/painel.html`. Sem essa flag, o painel volta para a tela de entrada.
+- Os cards, o gráfico e a lista de pedidos usam números de exemplo. A tabela de estoque lê `data/produtos.js`: cada variação vira uma linha, com foto, coleção, cor, tamanho e quantidade.
+- O selo usa `adminDemo.estoqueBaixoAte` no `config.js` (hoje 2): zero é Esgotado, até esse número é Baixo, acima é Em estoque.
+- **Adicionar peça** e **Editar** só abrem um aviso: “Demonstração: nada é salvo”.
+
+Na Nuvemshop isso deixa de ser uma página à parte. O painel da própria plataforma já mostra vendas, pedidos e estoque por variação. O caminho é o admin da conta da loja (Pedidos e Produtos), com os status reais de pagamento e envio. Esta área do protótipo não substitui esse painel e não deve ser indexada.
+
 ### WhatsApp — só atendimento
 
 - Um botão flutuante, pelo aplicativo da Loja de Aplicativos (buscar “WhatsApp”). Número `5573981063659`. Texto de abertura: “Olá! Tenho uma dúvida sobre a Boutique Dendê.” Sem resumo de carrinho e sem número de pedido.

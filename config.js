@@ -47,6 +47,10 @@
       jurosMensal: 1.99,
       minimoParcela: 15
     },
+    /* Quantidade por variação: acima disto "Em estoque"; de 1 até este número "Baixo"; 0 "Esgotado". */
+    adminDemo: {
+      estoqueBaixoAte: 2
+    },
     /* Faixa de confiança. trocaDias é texto de exemplo (modelo), não a política fechada da loja. */
     confianca: {
       trocaDias: 7,
