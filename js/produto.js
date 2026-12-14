@@ -82,13 +82,21 @@
       '<div class="linha-preco"><div class="qtd"><button type="button" data-acao="menos" aria-label="Diminuir">−</button><span>' + qtd + '</span><button type="button" data-acao="mais" aria-label="Aumentar">+</button></div>' +
       '<button type="button" class="btn" data-acao="add"' + (disponivel <= 0 ? " disabled" : "") + ">" + (disponivel <= 0 ? (est === 0 ? "Esgotado" : "Estoque de exemplo no carrinho") : "Adicionar ao carrinho") + "</button></div>" +
       "<p>" + BD.esc(produto.descricao) + "</p>" +
+      '<div id="faixa-confianca"></div>' +
       '<p class="nota">Foto do Instagram da Boutique Dendê, usada como referência. Composição e cuidados: a confirmar com a loja.</p>' +
-      '<form class="caixa" id="form-frete-pdp"><p><strong>Simular entrega (exemplo)</strong></p><p class="nota">O CEP só preenche a cidade. Os preços não são a tabela dos Correios.</p>' +
-      '<label class="campo"><span>CEP</span><input name="cep" inputmode="numeric" maxlength="9" placeholder="00000-000"></label>' +
-      '<button class="btn ghost sm" type="submit">Ver opções de exemplo</button><div id="resultado-frete"></div></form>' +
+      '<div id="frete-produto"></div>' +
       "</div></article>" +
       (relacionados.length ? '<section class="relacionados"><h2>Na mesma coleção</h2><div class="grade">' + relacionados.map(BD.cardProduto).join("") + "</div></section>" : "") +
       "</div>";
+    if (BD.montarConfianca) BD.montarConfianca(document.getElementById("faixa-confianca"), false);
+    if (BD.frete) BD.frete.montar(document.getElementById("frete-produto"), "produto");
+    var principal = raiz.querySelector(".principal");
+    if (principal) {
+      principal.setAttribute("fetchpriority", "high");
+      principal.decoding = "async";
+      principal.width = 720;
+      principal.height = 960;
+    }
   }
 
   raiz.addEventListener("click", function (evento) {
@@ -130,29 +138,6 @@
       }
     }
     if (nome !== "guia") render();
-  });
-
-  raiz.addEventListener("submit", function (evento) {
-    var form = evento.target;
-    if (!form || form.id !== "form-frete-pdp") return;
-    evento.preventDefault();
-    var cep = BD.digitos(form.cep.value);
-    var saida = document.getElementById("resultado-frete");
-    if (!saida) return;
-    if (cep.length !== 8) {
-      saida.innerHTML = '<p class="erro">Informe um CEP com 8 números.</p>';
-      return;
-    }
-    saida.innerHTML = '<p class="nota">Consultando CEP…</p>';
-    BD.consultarCep(cep).then(function (resultado) {
-      var destino = document.getElementById("resultado-frete");
-      if (!destino) return;
-      var lista = BD.fretesParaContexto({ consultou: true, ok: !!resultado.ok, cidade: resultado.cidade || "" });
-      var aviso = resultado.ok
-        ? "CEP de " + resultado.cidade + (resultado.uf ? " – " + resultado.uf : "") + ". Valores de exemplo."
-        : "Consulta de CEP indisponível. Valores de exemplo.";
-      destino.innerHTML = '<p class="nota">' + BD.esc(aviso) + "</p>" + BD.htmlFretes("", "frete-pdp", lista);
-    });
   });
 
   document.addEventListener("bd:carrinho", function () {

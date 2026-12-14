@@ -44,7 +44,7 @@ A venda fecha no site, no mesmo desenho do checkout da Nuvemshop. O WhatsApp nã
 3. **Adicionar ao carrinho** abre a gaveta. Dá para mudar a quantidade, tirar a peça ou ir para a página do carrinho.
 4. No carrinho, o CEP consulta o ViaCEP e mostra as opções de frete de exemplo. **Fechar pedido** segue no checkout da própria loja:
    - **Identificação** — e-mail, nome, CPF e telefone. Ficam só na aba. Nada é enviado.
-   - **Entrega** — de novo o CEP. Se o ViaCEP responder, a rua é preenchida; se falhar, o endereço é manual. Opções de exemplo: entrega em Ilhéus (quando a cidade do CEP é Ilhéus, ou quando a consulta falha), retirada no Vintage Mall, Correios PAC e Correios SEDEX.
+   - **Entrega** — CEP com ViaCEP. Ilhéus tem entrega local grátis. O restante do Brasil vê Econômico e Expresso, por região, com valores de exemplo. Dá para somar o envio protegido.
    - **Pagamento** — no molde do Nuvem Pago: Pix (QR e código fictícios), cartão de crédito com seletor de parcelas (sem juros até o limite do `config.js`, depois juros de exemplo) e boleto (linha digitável fictícia). Nenhum número de cartão é pedido. Cada meio liga e desliga no `config.js`.
    - **Confirmação** — número sequencial a partir de `#1001`, status (aguardando Pix, pagamento simulado ou aguardando compensação do boleto), resumo e o aviso de que nada foi cobrado.
 5. O carrinho é esvaziado na confirmação. Atualizar a página de confirmação ainda mostra o pedido desta aba.
@@ -80,7 +80,7 @@ A venda fecha no site, no mesmo desenho do checkout da Nuvemshop. O WhatsApp nã
 | Marca Feline no body e no kimono, Dress To no vestido listrado | A marca aparece na própria foto. O restante das peças está sem marca. |
 | Shoulder, Animale Jeans e Cantão | Citadas na landing. O filtro existe e a listagem explica que o exemplo ainda não tem peça dessas grifes. |
 | Desfile e Dia das Mães | Destaques citados na landing. A escolha de quais peças entram é exemplo. |
-| Entrega em Ilhéus R$ 18 em 1 dia útil, PAC R$ 28,90 em 8 a 14 dias, SEDEX R$ 46,50 em 3 a 6 dias, retirada grátis “a combinar” | Exemplo, no `config.js`. Não é a tabela dos Correios. |
+| Entrega em Ilhéus grátis; Econômico e Expresso por região; envio protegido R$ 6,90 + 1,5% do subtotal | Exemplo, em `freteTabela` no `config.js`. |
 | Pix, cartão (até 6×, sem juros até 3×, depois 1,99% ao mês de exemplo) e boleto | Demonstração no molde do Nuvem Pago. Códigos fictícios. O cartão não pede número. |
 | Trocas e devoluções | Estrutura provisória. O direito de arrependimento de 7 dias é a regra geral do Código de Defesa do Consumidor para compra fora da loja, não uma política redigida pela boutique. Prazo de troca por tamanho, estado da peça e quem paga o envio estão em branco. |
 | Guia de medidas | Sem números. A tabela oficial ainda não foi passada. |
@@ -152,12 +152,36 @@ Nada de pedir número de cartão fora do checkout do intermediador.
 
 ### Frete
 
-1. Cadastrar o centro de distribuição em Ilhéus (o endereço completo a loja confirma; a landing só traz Vintage Mall, loja 22, Centro).
-2. **Nuvem Envio** e/ou contrato dos **Correios** para PAC e SEDEX. O cálculo real usa peso (kg, com ponto: `0.300`) e altura, largura e comprimento em cm. Sem isso o frete não calcula. Os R$ 28,90 e R$ 46,50 do protótipo são exemplo, não a tabela.
-3. **Entrega em Ilhéus:** entrega personalizada em Configurações → Meios de envio, com nome claro, preço fixo (ou grátis) e zona limitada à cidade ou à faixa de CEP. A ajuda da Nuvemshop indica esse recurso a partir do plano Essencial. O valor de R$ 18 é só exemplo.
-4. **Retirada no Vintage Mall:** opção de retirar na loja, ou uma entrega personalizada grátis com esse nome, apontando para a loja 22.
+A simulação está em `config.js`, no objeto `freteTabela`. É a única tabela de preço e prazo. `js/frete.js` só lê esse objeto. A origem é Ilhéus-BA e o destino pode ser qualquer CEP do Brasil.
 
-No protótipo o CEP chama o ViaCEP só para preencher logradouro, bairro e cidade. Se a consulta falhar, a pessoa digita o endereço e os fretes de exemplo continuam na tela.
+Como editar:
+
+- Entrega local: `freteTabela.local` (nome, `preco`, `prazoMin`, `prazoMax`). Hoje o preço de exemplo é R$ 0 e o prazo é 1 dia útil.
+- Faixa tratada como Ilhéus quando o ViaCEP não responde: `freteTabela.ilheus.min` e `.max` (45650000 a 45664999). Se o ViaCEP responder, a cidade precisa ser Ilhéus/BA.
+- Demais regiões: `freteTabela.regioes.nordeste`, `sudeste`, `sul`, `centro-oeste` e `norte`. Cada uma tem `economico` e `expresso`, com `preco`, `prazoMin` e `prazoMax`.
+- Envio protegido: `freteTabela.protegido`. O valor é `fixo + subtotal × percentual / 100` (exemplo: R$ 6,90 + 1,5% do subtotal). `disponivelEmIlheus: true` inclui a entrega local, porque a embalagem e o seguro também valem dentro da cidade.
+- Textos da interface: `freteTabela.textos`.
+
+Valores de exemplo desta versão:
+
+| Destino | Econômico | Expresso |
+| --- | --- | --- |
+| Ilhéus | grátis, 1 dia útil (só esta opção) | — |
+| Nordeste | R$ 22,90, 5 a 9 dias úteis | R$ 36,90, 2 a 4 dias úteis |
+| Sudeste | R$ 29,90, 6 a 10 dias úteis | R$ 44,90, 3 a 5 dias úteis |
+| Sul | R$ 34,90, 7 a 12 dias úteis | R$ 52,90, 4 a 6 dias úteis |
+| Centro-Oeste | R$ 32,90, 6 a 11 dias úteis | R$ 49,90, 3 a 6 dias úteis |
+| Norte | R$ 39,90, 8 a 14 dias úteis | R$ 59,90, 4 a 7 dias úteis |
+
+Na Nuvemshop o frete deixa de ser esta tabela:
+
+1. Cadastrar o centro de distribuição em Ilhéus (o endereço completo a loja confirma; a landing só traz Vintage Mall, loja 22, Centro).
+2. **Nuvem Envio** calcula PAC, SEDEX ou outras modalidades pelo peso e pelas medidas do produto. O nome que aparece para a cliente pode ser “Econômico” e “Expresso”, sem precisar citar a transportadora na vitrine.
+3. **Entrega em Ilhéus:** frete personalizado, grátis ou com taxa fechada pela loja, limitado à cidade ou à faixa de CEP. A ajuda da Nuvemshop indica esse recurso a partir do plano Essencial.
+4. **Retirada no Vintage Mall:** opção de retirar na loja, apontando para a loja 22.
+5. O adicional “envio protegido” vira um frete personalizado, um seguro da transportadora ou um produto de embalagem. O protótipo só mostra a conta de exemplo.
+
+O CEP no protótipo chama o ViaCEP para mostrar cidade e UF e preencher a rua. Se a consulta falhar, a UF é estimada pela faixa numérica e o cálculo continua. CEP inexistente não gera frete.
 
 ### WhatsApp — só atendimento
 

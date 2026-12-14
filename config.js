@@ -39,12 +39,105 @@
       pedido: "bd_pedido_v1",
       pedidoNumero: "bd_pedido_seq_v1"
     },
-    /* Parcelamento de exemplo do cartão. semJurosAte inclui essa parcela. jurosMensal é % ao mês, tabela Price, só ilustrativo. */
+    /* Parcelamento de exemplo do cartão. semJurosAte inclui essa parcela. jurosMensal é % ao mês, tabela Price, só ilustrativo.
+       maxParcelas é a única fonte do texto "Parcele em até Nx". */
     parcelamento: {
       maxParcelas: 6,
       semJurosAte: 3,
       jurosMensal: 1.99,
       minimoParcela: 15
+    },
+    /* Faixa de confiança. trocaDias é texto de exemplo (modelo), não a política fechada da loja. */
+    confianca: {
+      trocaDias: 7,
+      itens: [
+        { id: "segura", titulo: "Compra segura" },
+        { id: "troca", titulo: "Troca em até {dias} dias" },
+        { id: "parcelas", titulo: "Parcele em até {max}x" }
+      ]
+    },
+    /*
+     * Frete simulado. Origem: Ilhéus-BA. A loja atende o Brasil todo.
+     * Todos os preços e prazos são EXEMPLO. Não são tabela de transportadora.
+     * Ilhéus: entrega local grátis. Demais regiões: Econômico e Expresso.
+     * Envio protegido: valor = fixo + subtotal * (percentual / 100).
+     * disponivelEmIlheus: true — a proteção vale também na entrega local (embalagem e seguro).
+     * Faixas de CEP por UF são intervalos numéricos públicos, só para o fallback offline.
+     */
+    freteTabela: {
+      origem: "Ilhéus-BA",
+      ilheus: { min: 45650000, max: 45664999, cidade: "Ilhéus", uf: "BA" },
+      local: { id: "local", nome: "Entrega em Ilhéus", preco: 0, prazoMin: 1, prazoMax: 1 },
+      regioes: {
+        nordeste: {
+          economico: { preco: 22.9, prazoMin: 5, prazoMax: 9 },
+          expresso: { preco: 36.9, prazoMin: 2, prazoMax: 4 }
+        },
+        sudeste: {
+          economico: { preco: 29.9, prazoMin: 6, prazoMax: 10 },
+          expresso: { preco: 44.9, prazoMin: 3, prazoMax: 5 }
+        },
+        sul: {
+          economico: { preco: 34.9, prazoMin: 7, prazoMax: 12 },
+          expresso: { preco: 52.9, prazoMin: 4, prazoMax: 6 }
+        },
+        "centro-oeste": {
+          economico: { preco: 32.9, prazoMin: 6, prazoMax: 11 },
+          expresso: { preco: 49.9, prazoMin: 3, prazoMax: 6 }
+        },
+        norte: {
+          economico: { preco: 39.9, prazoMin: 8, prazoMax: 14 },
+          expresso: { preco: 59.9, prazoMin: 4, prazoMax: 7 }
+        }
+      },
+      protegido: {
+        ativo: true,
+        disponivelEmIlheus: true,
+        fixo: 6.9,
+        percentual: 1.5,
+        nome: "Envio protegido",
+        descricao: "Embalagem reforçada, seguro pelo valor declarado e rastreio prioritário."
+      },
+      textos: {
+        simulado: "Valor estimado / simulação",
+        seguro: "Envio com seguro e rastreio",
+        invalido: "Informe um CEP com 8 números.",
+        inexistente: "Não encontramos esse CEP. Confira os números.",
+        offline: "Não deu para consultar o CEP agora. A UF abaixo é estimada pela faixa e o frete segue como simulação.",
+        calcular: "Calcular frete"
+      },
+      faixasUf: [
+        { uf: "SP", regiao: "sudeste", min: 1000000, max: 19999999 },
+        { uf: "RJ", regiao: "sudeste", min: 20000000, max: 28999999 },
+        { uf: "ES", regiao: "sudeste", min: 29000000, max: 29999999 },
+        { uf: "MG", regiao: "sudeste", min: 30000000, max: 39999999 },
+        { uf: "BA", regiao: "nordeste", min: 40000000, max: 48999999 },
+        { uf: "SE", regiao: "nordeste", min: 49000000, max: 49999999 },
+        { uf: "PE", regiao: "nordeste", min: 50000000, max: 56999999 },
+        { uf: "AL", regiao: "nordeste", min: 57000000, max: 57999999 },
+        { uf: "PB", regiao: "nordeste", min: 58000000, max: 58999999 },
+        { uf: "RN", regiao: "nordeste", min: 59000000, max: 59999999 },
+        { uf: "CE", regiao: "nordeste", min: 60000000, max: 63999999 },
+        { uf: "PI", regiao: "nordeste", min: 64000000, max: 64999999 },
+        { uf: "MA", regiao: "nordeste", min: 65000000, max: 65999999 },
+        { uf: "PA", regiao: "norte", min: 66000000, max: 68899999 },
+        { uf: "AP", regiao: "norte", min: 68900000, max: 68999999 },
+        { uf: "AM", regiao: "norte", min: 69000000, max: 69299999 },
+        { uf: "RR", regiao: "norte", min: 69300000, max: 69399999 },
+        { uf: "AM", regiao: "norte", min: 69400000, max: 69899999 },
+        { uf: "AC", regiao: "norte", min: 69900000, max: 69999999 },
+        { uf: "DF", regiao: "centro-oeste", min: 70000000, max: 72799999 },
+        { uf: "GO", regiao: "centro-oeste", min: 72800000, max: 72999999 },
+        { uf: "DF", regiao: "centro-oeste", min: 73000000, max: 73699999 },
+        { uf: "GO", regiao: "centro-oeste", min: 73700000, max: 76799999 },
+        { uf: "RO", regiao: "norte", min: 76800000, max: 76999999 },
+        { uf: "TO", regiao: "norte", min: 77000000, max: 77999999 },
+        { uf: "MT", regiao: "centro-oeste", min: 78000000, max: 78899999 },
+        { uf: "MS", regiao: "centro-oeste", min: 79000000, max: 79999999 },
+        { uf: "PR", regiao: "sul", min: 80000000, max: 87999999 },
+        { uf: "SC", regiao: "sul", min: 88000000, max: 89999999 },
+        { uf: "RS", regiao: "sul", min: 90000000, max: 99999999 }
+      ]
     },
     tamanhosOrdem: ["PP", "P", "M", "G", "GG", "Único"],
     categorias: [
@@ -102,52 +195,6 @@
         ativo: true,
         nome: "Boleto",
         texto: "Demonstração. A linha digitável é fictícia e não deve ser paga."
-      }
-    ],
-    fretes: [
-      {
-        id: "delivery-ilheus",
-        ativo: true,
-        nome: "Entrega em Ilhéus",
-        texto: "Entrega na cidade. Valor e prazo de exemplo — a loja ainda não fechou a taxa nem os bairros.",
-        preco: 18,
-        prazo: "1 dia útil",
-        exemplo: true,
-        pedeEndereco: true,
-        soIlheus: true
-      },
-      {
-        id: "retirada-vintage",
-        ativo: true,
-        nome: "Retirada no Vintage Mall",
-        texto: "Vintage Mall, loja 22, Centro. Prazo de exemplo: a combinar na loja.",
-        preco: 0,
-        prazo: "a combinar",
-        exemplo: true,
-        pedeEndereco: false,
-        soIlheus: false
-      },
-      {
-        id: "correios-pac",
-        ativo: true,
-        nome: "Correios PAC",
-        texto: "Valor e prazo de exemplo. Na Nuvemshop o cálculo sai do Nuvem Envio ou dos Correios.",
-        preco: 28.9,
-        prazo: "8 a 14 dias úteis",
-        exemplo: true,
-        pedeEndereco: true,
-        soIlheus: false
-      },
-      {
-        id: "correios-sedex",
-        ativo: true,
-        nome: "Correios SEDEX",
-        texto: "Valor e prazo de exemplo, mais rápido que o PAC. Não é a tabela oficial dos Correios.",
-        preco: 46.5,
-        prazo: "3 a 6 dias úteis",
-        exemplo: true,
-        pedeEndereco: true,
-        soIlheus: false
       }
     ]
   };

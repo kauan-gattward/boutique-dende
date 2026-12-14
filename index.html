@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://viacep.com.br; frame-src https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
@@ -31,12 +32,13 @@
           <p class="meta" id="contagem-catalogo"></p>
         </div>
         <div class="hero-img">
-          <img src="assets/post07.jpg" alt="Look branco nas ruas de pedra" width="720" height="900">
+          <img src="assets/post07.jpg" alt="Look branco nas ruas de pedra" width="720" height="900" fetchpriority="high" decoding="async">
           <span class="selo">Coleção<br>da estação</span>
         </div>
       </div>
     </div>
   </section>
+  <div class="envolve"><div id="faixa-confianca"></div></div>
 
   <section class="sec" id="colecoes">
     <div class="envolve">
@@ -44,10 +46,10 @@
       <h2>Coleções por estação</h2>
       <p class="intro sub">A cada temporada, uma nova curadoria com peças em quantidade limitada. Quando acaba, acaba.</p>
       <div class="colecoes">
-        <a class="colecao" href="produtos.html?cat=verao"><img src="assets/post05.jpg" alt="Body e kimono estampado"><span><strong>Verão</strong><small>Moda praia, kimonos e tecidos leves para os dias de sol no litoral.</small></span></a>
-        <a class="colecao" href="produtos.html?cat=resort"><img src="assets/post08.jpg" alt="Saída de praia listrada"><span><strong>Resort</strong><small>Saídas, cangas e saias amarradas que vão da praia ao jantar.</small></span></a>
-        <a class="colecao" href="produtos.html?cat=festa"><img src="assets/post06.jpg" alt="Vestido longo listrado"><span><strong>Festa &amp; Ocasiões</strong><small>Vestidos e conjuntos para celebrar datas especiais com elegância.</small></span></a>
-        <a class="colecao" href="produtos.html?cat=acessorios"><img src="assets/post11.jpg" alt="Colar dourado"><span><strong>Acessórios</strong><small>Bolsas, chapéus e colares dos looks da loja.</small></span></a>
+        <a class="colecao" href="produtos.html?cat=verao"><img src="assets/post05.jpg" alt="Body e kimono estampado" width="480" height="640" loading="lazy" decoding="async"><span><strong>Verão</strong><small>Moda praia, kimonos e tecidos leves para os dias de sol no litoral.</small></span></a>
+        <a class="colecao" href="produtos.html?cat=resort"><img src="assets/post08.jpg" alt="Saída de praia listrada" width="480" height="640" loading="lazy" decoding="async"><span><strong>Resort</strong><small>Saídas, cangas e saias amarradas que vão da praia ao jantar.</small></span></a>
+        <a class="colecao" href="produtos.html?cat=festa"><img src="assets/post06.jpg" alt="Vestido longo listrado" width="480" height="640" loading="lazy" decoding="async"><span><strong>Festa &amp; Ocasiões</strong><small>Vestidos e conjuntos para celebrar datas especiais com elegância.</small></span></a>
+        <a class="colecao" href="produtos.html?cat=acessorios"><img src="assets/post11.jpg" alt="Colar dourado" width="480" height="640" loading="lazy" decoding="async"><span><strong>Acessórios</strong><small>Bolsas, chapéus e colares dos looks da loja.</small></span></a>
       </div>
       <p class="intro sub" style="margin-top:1.6rem">Marcas e destaques que você encontra na loja:</p>
       <ul class="marcas">
@@ -75,8 +77,8 @@
   <section class="sec" style="padding-top:0">
     <div class="envolve editorial">
       <div class="editorial-imgs">
-        <img src="assets/post10.jpg" alt="Interior da Boutique Dendê">
-        <img src="assets/post02.jpg" alt="Detalhe da loja">
+        <img src="assets/post10.jpg" alt="Interior da Boutique Dendê" width="640" height="800" loading="lazy" decoding="async">
+        <img src="assets/post02.jpg" alt="Detalhe da loja" width="480" height="640" loading="lazy" decoding="async">
       </div>
       <div>
         <p class="sobretitulo">Quem faz a Dendê</p>
@@ -118,12 +120,12 @@
       <h2>Siga a Dendê no Instagram</h2>
       <p class="intro sub">Mais de 6 mil seguidoras acompanham novidades, bastidores, desfiles e looks das clientes.</p>
       <div class="galeria">
-        <img src="assets/post01.jpg" alt="Vestido longo estampado">
-        <img src="assets/post04.jpg" alt="Vestido branco e bolsa de palha">
-        <img src="assets/post12.jpg" alt="Camisa estampada e biquíni">
-        <img src="assets/post11.jpg" alt="Colar dourado">
-        <img src="assets/post03.jpg" alt="Biquíni com conchas">
-        <img src="assets/post09.jpg" alt="Looks brancos">
+        <img src="assets/post01.jpg" alt="Vestido longo estampado" width="480" height="640" loading="lazy" decoding="async">
+        <img src="assets/post04.jpg" alt="Vestido branco e bolsa de palha" width="480" height="640" loading="lazy" decoding="async">
+        <img src="assets/post12.jpg" alt="Camisa estampada e biquíni" width="480" height="640" loading="lazy" decoding="async">
+        <img src="assets/post11.jpg" alt="Colar dourado" width="480" height="640" loading="lazy" decoding="async">
+        <img src="assets/post03.jpg" alt="Biquíni com conchas" width="480" height="640" loading="lazy" decoding="async">
+        <img src="assets/post09.jpg" alt="Looks brancos" width="480" height="640" loading="lazy" decoding="async">
       </div>
       <p class="centro"><a class="btn" data-ig href="https://www.instagram.com/boutique_dende/" target="_blank" rel="noopener">Seguir @boutique_dende</a></p>
     </div>
@@ -148,6 +150,7 @@
 <script src="config.js"></script>
 <script src="data/produtos.js"></script>
 <script src="js/loja.js"></script>
+<script src="js/frete.js"></script>
 <script src="js/home.js"></script>
 </body>
 </html>

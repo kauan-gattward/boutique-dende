@@ -18,11 +18,14 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: var(--sans);
+  font-size: 16px;
   font-weight: 300;
   color: var(--ink);
   background: var(--cream);
   line-height: 1.6;
 }
+input, select, textarea, button { font-size: 16px; }
+.btn, .icone, .opcao, .cor, .nav-baixo a, .nav-baixo button { min-height: 44px; }
 body.travado { overflow: hidden; }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
@@ -834,7 +837,7 @@ textarea { min-height: 120px; resize: vertical; }
   margin-bottom: 1rem;
 }
 
-@media (max-width: 899px) {
+@media (max-width: 767px) {
   .filtros {
     display: none;
   }
@@ -857,7 +860,7 @@ textarea { min-height: 120px; resize: vertical; }
   .passos-entrega { grid-template-columns: repeat(3, 1fr); }
 }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .envolve { width: min(1120px, calc(100% - 4rem)); }
   .hero { padding: 2.5rem 0 3rem; }
   .hero-grid { grid-template-columns: 1.05fr 0.95fr; }
@@ -883,6 +886,45 @@ textarea { min-height: 120px; resize: vertical; }
   .topo.busca-aberta .busca { position: static; padding: 0; background: transparent; border: 0; }
   .topo-wa { display: inline-block; }
   .marca { margin-right: 0.4rem; }
+}
+
+.nav-baixo { display: none; }
+.confianca { list-style: none; display: grid; gap: 0.6rem; margin: 1rem 0; padding: 0; }
+@media (min-width: 768px) { .confianca { grid-template-columns: repeat(3, 1fr); } }
+.confianca li { display: flex; align-items: center; gap: 0.55rem; background: #fff; border-radius: 14px; padding: 0.75rem 0.8rem; min-height: 44px; }
+.confianca-icone { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--sand); color: var(--wine); font-weight: 600; }
+.confianca.compacta { grid-template-columns: 1fr; margin: 0 0 0.8rem; }
+@media (min-width: 768px) { .confianca.compacta { grid-template-columns: repeat(3, 1fr); } }
+.opcao-protegida { display: flex; align-items: center; gap: 0.6rem; min-height: 44px; margin-top: 0.6rem; }
+.opcao-protegida[hidden], .nota[hidden] { display: none; }
+.frete-local { font-weight: 500; margin: 0.4rem 0; }
+.bloco-frete .nota, .bloco-frete .selo-placeholder { font-size: 16px; }
+@media (max-width: 767px) {
+  .abre-menu { display: none; }
+  .nav-baixo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 28;
+    background: rgba(251, 244, 232, 0.97);
+    border-top: 1px solid var(--sand);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .nav-baixo a, .nav-baixo button {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 0.1rem; min-height: 56px; background: none; border: 0; color: var(--ink);
+    text-decoration: none; font-size: 12px; position: relative; padding: 0.35rem 0;
+  }
+  .nav-baixo .selo-qtd { top: 4px; right: calc(50% - 22px); }
+  body { padding-bottom: calc(4.8rem + env(safe-area-inset-bottom)); }
+  .float { bottom: calc(5rem + env(safe-area-inset-bottom)); max-width: 11rem; }
+  .toast { bottom: calc(5.6rem + env(safe-area-inset-bottom)); }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .pagina-lista .grade { grid-template-columns: repeat(2, 1fr); }
+  .hero-grid { grid-template-columns: 1fr; }
+  .colecoes { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {

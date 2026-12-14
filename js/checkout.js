@@ -48,27 +48,25 @@
     return { consultou: !!estado.entrega.consultou, ok: !!estado.entrega.cepOk, cidade: estado.entrega.cidade || "" };
   }
 
-  function fretesAgora() {
-    if (!estado.entrega.consultou) return [];
-    return BD.fretesParaContexto(contextoFrete());
+  function quote() {
+    return BD.frete.cotacao(BD.subtotal());
   }
 
   function freteAtual() {
-    var id = estado.entrega.freteId;
-    return fretesAgora().filter(function (frete) { return frete.id === id; })[0] || null;
+    return quote().opcao;
   }
 
   function entregaOk() {
-    var frete = freteAtual();
-    if (!estado.entrega.consultou || !frete) return false;
-    if (!frete.pedeEndereco) return true;
-    var e = estado.entrega;
-    return BD.digitos(e.cep).length === 8 && e.rua.trim() && e.numero.trim() && e.bairro.trim() && e.cidade.trim();
+    var q = quote();
+    var e = (q.estado && q.estado.endereco) || {};
+    var consulta = q.estado && q.estado.consulta;
+    if (!q.opcao || !consulta) return false;
+    if (consulta.status === "invalido" || consulta.status === "inexistente") return false;
+    return !!(String(e.rua || "").trim() && String(e.numero || "").trim() && String(e.bairro || "").trim() && String(e.cidade || "").trim());
   }
 
   function totalBase() {
-    var frete = freteAtual();
-    return BD.subtotal() + (frete ? Number(frete.preco) || 0 : 0);
+    return quote().total;
   }
 
   function parcelaEscolhida() {
@@ -155,12 +153,14 @@
   }
 
   function errosEntrega() {
-    if (!estado.entrega.consultou) return "Calcule o frete com o CEP antes de continuar.";
-    if (!freteAtual()) return "Escolha uma forma de entrega de exemplo.";
-    if (!freteAtual().pedeEndereco) return "";
-    var e = estado.entrega;
-    if (BD.digitos(e.cep).length !== 8) return "Informe um CEP com 8 números.";
-    if (!e.rua.trim() || !e.numero.trim() || !e.bairro.trim() || !e.cidade.trim()) return "Preencha rua, número, bairro e cidade.";
+    var q = quote();
+    var consulta = q.estado && q.estado.consulta;
+    if (!consulta) return "Calcule o frete com o CEP antes de continuar.";
+    if (consulta.status === "invalido") return "Informe um CEP com 8 números.";
+    if (consulta.status === "inexistente") return "Não encontramos esse CEP. Confira os números.";
+    if (!q.opcao) return "Escolha uma forma de entrega da simulação.";
+    var e = q.estado.endereco || {};
+    if (!String(e.rua || "").trim() || !String(e.numero || "").trim() || !String(e.bairro || "").trim() || !String(e.cidade || "").trim()) return "Preencha rua, número, bairro e cidade.";
     return "";
   }
 
@@ -172,16 +172,18 @@
     var itens = linhas.map(function (linha) {
       return "<li>" + BD.esc(linha.produto.nome) + " · " + BD.esc(linha.item.cor) + " / " + BD.esc(linha.item.tamanho) + " · " + linha.item.qtd + "×</li>";
     }).join("");
-    var entrega = frete ? BD.precoFrete(frete) : "a escolher";
+    var q = quote();
+    var entrega = q.opcao ? (q.frete === 0 ? "Grátis" : BD.brl(q.frete)) : "a escolher";
     var extra = "";
     if (estado.pagamentoId === "cartao" && parcelaEscolhida()) {
       var parcela = parcelaEscolhida();
       extra = '<div class="linha-preco"><span>Parcelas</span><strong>' + parcela.n + "× " + BD.brl(parcela.valorParcela) + "</strong></div>";
     }
     return '<aside class="resumo"><h2>Seu pedido</h2><ul class="lista-pedido">' + itens + "</ul>" +
-      '<div class="linha-preco"><span>Subtotal</span><strong>' + BD.brl(sub) + "</strong></div>" +
-      '<div class="linha-preco"><span>Entrega</span><strong>' + entrega + "</strong></div>" + extra +
-      '<div class="linha-preco"><span>Total</span><strong>' + BD.brl(total) + "</strong></div>" +
+      '<div class="linha-preco"><span>Subtotal</span><strong data-resumo="subtotal">' + BD.brl(sub) + "</strong></div>" +
+      '<div class="linha-preco"><span>Frete</span><strong data-resumo="frete">' + entrega + "</strong></div>" +
+      '<div class="linha-preco"><span>Envio protegido</span><strong data-resumo="protegido">' + BD.brl(q.protegido) + "</strong></div>" + extra +
+      '<div class="linha-preco"><span>Total</span><strong data-resumo="total">' + BD.brl(total) + "</strong></div>" +
       '<p class="nota">Demonstração. Nenhum valor será cobrado.</p><p><a href="carrinho.html">Editar carrinho</a></p></aside>';
   }
 
@@ -211,37 +213,8 @@
       '<button class="btn" type="submit">Continuar para entrega</button></div></form>';
   }
 
-  function htmlEndereco() {
-    var e = estado.entrega;
-    var frete = freteAtual();
-    if (frete && !frete.pedeEndereco) {
-      return '<p class="caixa">Retirada em ' + BD.esc(CFG.local.nome) + ", " + BD.esc(CFG.local.linha) + ". " + BD.esc(CFG.local.horario) + "</p>";
-    }
-    if (!estado.entrega.consultou) return "";
-    return '<div class="campos">' +
-      campo("Rua", "rua", "text", e.rua, "address-line1") +
-      campo("Número", "numero", "text", e.numero, "off") +
-      campo("Complemento", "complemento", "text", e.complemento, "off") +
-      campo("Bairro", "bairro", "text", e.bairro, "off") +
-      campo("Cidade", "cidade", "text", e.cidade, "address-level2") +
-      "</div>";
-  }
-
   function htmlEntrega(erro) {
-    var e = estado.entrega;
-    var opcoes = estado.entrega.consultou
-      ? BD.htmlFretes(e.freteId, "frete", fretesAgora())
-      : '<p class="nota">Informe o CEP e calcule para ver entrega em Ilhéus, retirada no Vintage Mall, PAC e SEDEX. Os preços são exemplo.</p>';
-    if (estado.entrega.consultou && !fretesAgora().length) {
-      opcoes = '<p class="nota">Nenhuma forma de entrega de exemplo está ativa.</p>';
-    }
-    return '<form id="form-entrega" novalidate>' +
-      '<p class="caixa-aviso">O CEP consulta o ViaCEP só para preencher a rua. Se a consulta falhar, preencha o endereço. Nenhum frete é o valor real dos Correios.</p>' +
-      '<div class="cep-linha"><label class="campo"><span>CEP</span><input name="cep" id="cep-entrega" inputmode="numeric" maxlength="9" autocomplete="postal-code" placeholder="00000-000" value="' + BD.esc(e.cep) + '"></label>' +
-      '<button type="button" class="btn ghost" id="calcular-frete">Calcular frete</button></div>' +
-      '<p class="nota" id="aviso-cep">' + BD.esc(e.aviso || "") + "</p>" +
-      '<div id="opcoes-frete">' + opcoes + "</div>" +
-      htmlEndereco() +
+    return '<form id="form-entrega" novalidate><div id="frete-checkout"></div>' +
       '<p class="erro" role="alert">' + BD.esc(erro || "") + '</p><div class="ctas"><button type="button" class="btn ghost" data-voltar="1">Voltar</button><button class="btn" type="submit">Continuar para pagamento</button></div></form>';
   }
 
@@ -301,9 +274,11 @@
   function concluir() {
     var linhas = BD.linhasCarrinho();
     if (!linhas.length || !dadosOk() || !entregaOk() || !pagamentoOk()) return;
-    var frete = freteAtual();
+    var q = quote();
+    var frete = q.opcao;
     var pagamento = BD.pagamentoPorId(estado.pagamentoId);
     var parcela = pagamento.id === "cartao" ? parcelaEscolhida() : null;
+    if (!frete) return;
     var numero = proximoNumero();
     var pedido = {
       numero: "#" + numero,
@@ -321,21 +296,22 @@
       }),
       subtotal: BD.subtotal(),
       frete: { id: frete.id, nome: frete.nome, preco: frete.preco, prazo: frete.prazo },
-      total: pagamento.id === "cartao" && parcela ? parcela.totalFinal : BD.subtotal() + frete.preco,
+      protegido: { nome: CFG.freteTabela.protegido.nome, preco: q.protegido },
+      total: pagamento.id === "cartao" && parcela ? parcela.totalFinal : q.total,
       dados: {
         nome: estado.dados.nome,
         email: estado.dados.email,
         cpf: estado.dados.cpf,
         telefone: estado.dados.telefone
       },
-      endereco: frete.pedeEndereco ? {
-        cep: estado.entrega.cep,
-        rua: estado.entrega.rua,
-        numero: estado.entrega.numero,
-        complemento: estado.entrega.complemento,
-        bairro: estado.entrega.bairro,
-        cidade: estado.entrega.cidade
-      } : null,
+      endereco: {
+        cep: q.estado.cep,
+        rua: q.estado.endereco.rua,
+        numero: q.estado.endereco.numero,
+        complemento: q.estado.endereco.complemento,
+        bairro: q.estado.endereco.bairro,
+        cidade: q.estado.endereco.cidade
+      },
       pagamento: {
         id: pagamento.id,
         nome: pagamento.nome,
@@ -371,7 +347,8 @@
       "<p>Nenhum pagamento foi processado. Nenhum dado saiu deste navegador. Na loja real, este pedido apareceria no painel da Nuvemshop.</p>" +
       "<p>" + BD.esc(data) + " · " + detalhe + "</p>" +
       '<div class="caixa" style="text-align:left"><ul class="lista-pedido">' + itens + "</ul>" +
-      '<div class="linha-preco"><span>Entrega</span><strong>' + BD.esc(pedido.frete.nome) + " · " + (pedido.frete.preco === 0 ? "Grátis" : BD.brl(pedido.frete.preco)) + "</strong></div>" +
+      '<div class="linha-preco"><span>Frete</span><strong>' + BD.esc(pedido.frete.nome) + " · " + (pedido.frete.preco === 0 ? "Grátis" : BD.brl(pedido.frete.preco)) + "</strong></div>" +
+      '<div class="linha-preco"><span>Envio protegido</span><strong>' + BD.brl(pedido.protegido ? pedido.protegido.preco : 0) + "</strong></div>" +
       '<div class="linha-preco"><span>Total de exemplo</span><strong>' + BD.brl(pedido.total) + "</strong></div>" +
       "<p>" + BD.esc(pedido.dados.nome) + " · " + BD.esc(pedido.dados.email) + "</p>" +
       "<p>" + BD.esc(pedido.endereco ? BD.formatarEndereco(pedido.endereco) : (CFG.local.nome + ", " + CFG.local.linha)) + "</p></div>" +
@@ -386,48 +363,18 @@
       return;
     }
     if (etapa === 4) {
-      raiz.innerHTML = '<div class="pagina envolve">' + BD.migalhas([{ nome: "Carrinho", href: "carrinho.html" }, { nome: "Confirmação" }]) + htmlConfirmacao() + "</div>";
+      raiz.innerHTML = '<div class="pagina envolve">' + BD.migalhas([{ nome: "Carrinho", href: "carrinho.html" }, { nome: "Confirmação" }]) +
+        '<div id="faixa-confianca" data-compacto="1"></div>' + htmlConfirmacao() + "</div>";
+      if (BD.montarConfianca) BD.montarConfianca(document.getElementById("faixa-confianca"), true);
       return;
     }
     var miolo = etapa === 1 ? htmlDados(erro) : (etapa === 2 ? htmlEntrega(erro) : htmlPagamento(erro));
     var titulos = { 1: "Identificação", 2: "Entrega", 3: "Pagamento" };
     raiz.innerHTML = '<div class="pagina envolve">' + BD.migalhas([{ nome: "Carrinho", href: "carrinho.html" }, { nome: "Fechar pedido" }]) +
-      "<h1>" + titulos[etapa] + "</h1>" + passos(etapa) +
+      '<div id="faixa-confianca" data-compacto="1"></div><h1>' + titulos[etapa] + "</h1>" + passos(etapa) +
       '<div class="checkout-layout"><div class="painel">' + miolo + "</div>" + resumoLateral() + "</div></div>";
-  }
-
-  function calcularFrete() {
-    lerFormulario();
-    var cep = BD.digitos(estado.entrega.cep);
-    if (cep.length !== 8) {
-      estado.entrega.consultou = false;
-      estado.entrega.aviso = "Informe um CEP com 8 números.";
-      salvar();
-      render("Informe um CEP com 8 números.");
-      return;
-    }
-    var botao = document.getElementById("calcular-frete");
-    if (botao) {
-      botao.disabled = true;
-      botao.textContent = "Consultando…";
-    }
-    BD.consultarCep(cep).then(function (resultado) {
-      estado.entrega.consultou = true;
-      estado.entrega.cepOk = !!resultado.ok;
-      if (resultado.ok) {
-        if (resultado.rua) estado.entrega.rua = resultado.rua;
-        if (resultado.bairro) estado.entrega.bairro = resultado.bairro;
-        if (resultado.cidade) estado.entrega.cidade = resultado.cidade;
-        estado.entrega.uf = resultado.uf || "";
-        estado.entrega.aviso = "Endereço de " + resultado.cidade + (resultado.uf ? " – " + resultado.uf : "") + " preenchido pelo ViaCEP. Confira. Os fretes são exemplo.";
-      } else {
-        estado.entrega.aviso = "Não foi possível consultar o CEP. Preencha o endereço. Os fretes de exemplo continuam disponíveis.";
-      }
-      var disponiveis = BD.fretesParaContexto({ consultou: true, ok: !!resultado.ok, cidade: estado.entrega.cidade });
-      if (!disponiveis.some(function (frete) { return frete.id === estado.entrega.freteId; })) estado.entrega.freteId = "";
-      salvar();
-      render();
-    });
+    if (BD.montarConfianca) BD.montarConfianca(document.getElementById("faixa-confianca"), true);
+    if (etapa === 2 && BD.frete) BD.frete.montar(document.getElementById("frete-checkout"), "checkout");
   }
 
   raiz.addEventListener("submit", function (evento) {
@@ -451,10 +398,6 @@
   });
 
   raiz.addEventListener("click", function (evento) {
-    if (evento.target.id === "calcular-frete") {
-      calcularFrete();
-      return;
-    }
     var voltar = evento.target.closest("[data-voltar]");
     if (voltar) {
       lerFormulario();
@@ -491,6 +434,17 @@
     }
   });
 
+  function atualizarResumo() {
+    var q = quote();
+    var freteEl = document.querySelector("[data-resumo=frete]");
+    if (!freteEl) return;
+    freteEl.textContent = q.opcao ? (q.frete === 0 ? "Grátis" : BD.brl(q.frete)) : "a escolher";
+    var prot = document.querySelector("[data-resumo=protegido]");
+    if (prot) prot.textContent = BD.brl(q.protegido);
+    var totalEl = document.querySelector("[data-resumo=total]");
+    if (totalEl) totalEl.textContent = BD.brl(estado.pagamentoId === "cartao" ? totalCobrado() : (q.opcao ? q.total : BD.subtotal()));
+  }
+  if (BD.frete) BD.frete.aoMudar(atualizarResumo);
   if (!location.hash) history.replaceState(null, "", "checkout.html#dados");
   render();
 })();
