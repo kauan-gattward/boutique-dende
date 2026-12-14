@@ -210,6 +210,9 @@
     simulado.textContent = TAB.textos.simulado;
     caixa.appendChild(simulado);
 
+    var notaVolume = el("p", "nota");
+    caixa.appendChild(notaVolume);
+
     var seguro = el("p", "nota");
     seguro.textContent = TAB.textos.seguro;
     caixa.appendChild(seguro);
@@ -335,6 +338,10 @@
 
     function desenharResultado() {
       var consulta = estado.consulta;
+      var volume = BD.volumeExemplo ? BD.volumeExemplo(modo) : null;
+      notaVolume.textContent = volume
+        ? "Peso de exemplo: " + volume.peso + " kg. Medidas de exemplo (" + volume.medidas + "). Estes dados não alteram o preço da tabela por região."
+        : "";
       mensagem.textContent = "";
       local.textContent = "";
       grupo.textContent = "";

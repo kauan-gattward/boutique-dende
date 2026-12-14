@@ -67,6 +67,47 @@
     return Number(variacao.tamanhos[tamanho]) || 0;
   }
 
+  function medidasDe(p, cor, tamanho) {
+    var variacao = p.variacoes.find(function (v) { return v.cor === cor; });
+    if (!variacao || !variacao.medidas) return null;
+    return variacao.medidas[tamanho] || null;
+  }
+
+  function volumeExemplo(modo) {
+    var itens = lerCarrinho().itens;
+    if (itens.length) {
+      var peso = 0;
+      var tem = false;
+      itens.forEach(function (item) {
+        var p = produto(item.id);
+        var m = p && medidasDe(p, item.cor, item.tamanho);
+        if (!m) return;
+        tem = true;
+        peso += m.pesoKg * Number(item.qtd);
+      });
+      if (!tem) return null;
+      return {
+        peso: peso.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }),
+        medidas: "soma das peças do carrinho"
+      };
+    }
+    if (modo !== "produto") return null;
+    var id = "";
+    try { id = new URLSearchParams(location.search).get("id") || ""; } catch (e) { id = ""; }
+    var p = produto(id);
+    if (!p) return null;
+    var corBtn = document.querySelector("[data-cor][aria-pressed=true]");
+    var tamBtn = document.querySelector("[data-tamanho][aria-pressed=true]");
+    var cor = corBtn ? corBtn.getAttribute("data-cor") : p.variacoes[0].cor;
+    var tam = tamBtn ? tamBtn.getAttribute("data-tamanho") : "";
+    var m = medidasDe(p, cor, tam);
+    if (!m) return null;
+    return {
+      peso: Number(m.pesoKg).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }),
+      medidas: "altura " + m.alturaCm + " cm, largura " + m.larguraCm + " cm, comprimento " + m.comprimentoCm + " cm"
+    };
+  }
+
   function estoqueTotal(p) {
     return p.variacoes.reduce(function (soma, v) {
       return soma + Object.keys(v.tamanhos).reduce(function (s, t) {
@@ -329,7 +370,7 @@
     if (f.min !== null && p.preco < f.min) return false;
     if (f.max !== null && p.preco > f.max) return false;
     if (f.q) {
-      var blob = (p.nome + " " + p.descricao + " " + (p.marca || "") + " " + p.sku).toLocaleLowerCase("pt-BR");
+      var blob = (p.nome + " " + p.descricao + " " + (p.marca || "") + " " + (p.buscaSku || p.sku)).toLocaleLowerCase("pt-BR");
       if (blob.indexOf(f.q.toLocaleLowerCase("pt-BR")) === -1) return false;
     }
     return true;
@@ -801,6 +842,8 @@
     temTamanho: temTamanho,
     estoque: estoque,
     estoqueTotal: estoqueTotal,
+    medidasDe: medidasDe,
+    volumeExemplo: volumeExemplo,
     qtdNoCarrinho: qtdNoCarrinho,
     qtdTotal: qtdTotal,
     subtotal: subtotal,

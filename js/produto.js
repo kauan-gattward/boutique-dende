@@ -73,7 +73,7 @@
     raiz.innerHTML = '<div class="pagina envolve">' +
       BD.migalhas([{ nome: cat ? cat.nome : "Peças", href: "produtos.html?cat=" + encodeURIComponent(produto.categoria) }, { nome: produto.nome }]) +
       '<article class="produto"><div class="galeria-produto"><img class="principal" src="' + BD.esc(imagem.src) + '" alt="' + BD.esc(imagem.alt) + '">' + miniaturas + "</div>" +
-      '<div class="compra"><p class="sku">' + BD.esc(produto.sku) + " · exemplo</p><h1>" + BD.esc(produto.nome) + "</h1>" +
+      '<div class="compra"><p class="sku">' + BD.esc((variacao.skus && variacao.skus[tamanho]) || produto.sku) + " · exemplo</p><h1>" + BD.esc(produto.nome) + "</h1>" +
       (produto.marca ? "<p>" + BD.esc(produto.marca) + (produto.marcaNaFoto ? " · marca visível na foto do Instagram" : "") + "</p>" : "") +
       '<p class="preco-grande">' + BD.brl(produto.preco) + '</p><p class="nota">Preço e estoque de exemplo.</p>' +
       '<div class="bloco"><span>Cor</span><div class="grupo-opcoes">' + cores + "</div></div>" +

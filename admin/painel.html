@@ -17,29 +17,40 @@
 <p class="faixa-demo">Demonstração · dados de exemplo</p>
 <header class="topo-admin">
   <a class="marca" href="../index.html"><img src="../assets/logo.jpg" alt="" width="40" height="40"><span>Dendê</span></a>
-  <button type="button" class="btn ghost menu-admin" id="abre-menu-admin" aria-expanded="false" aria-controls="menu-admin">Menu</button>
   <button type="button" class="btn" id="adicionar-peca">Adicionar peça</button>
   <button type="button" class="btn ghost" id="sair">Sair</button>
 </header>
 <div class="admin-shell">
-  <nav class="admin-side" id="menu-admin" aria-label="Painel">
-    <a href="#resumo">Resumo</a>
-    <a href="#grafico">Vendas</a>
-    <a href="#estoque">Estoque</a>
-    <a href="#pedidos">Pedidos</a>
-  </nav>
   <main>
-    <section id="resumo" class="painel-bloco"><h1>Painel</h1><div class="cards" id="cards"></div></section>
+    <section id="resumo" class="painel-bloco"><h1>Painel</h1><div class="cards" id="cards"></div><p class="nota" id="nota-estoque"></p></section>
     <section id="grafico" class="painel-bloco"><h2>Vendas de exemplo</h2><div class="grafico" id="grafico-caixa"></div></section>
-    <section id="estoque" class="painel-bloco">
-      <h2>Estoque do catálogo de exemplo</h2>
-      <div class="ferramentas">
-        <label class="campo" style="margin:0;flex:1 1 180px"><span class="sr">Buscar peça</span><input id="busca-estoque" type="search" placeholder="Buscar por nome" aria-label="Buscar peça pelo nome"></label>
-        <label class="campo" style="margin:0"><span class="sr">Coleção</span><select id="filtro-colecao" aria-label="Filtrar por coleção"></select></label>
-      </div>
-      <div class="tabela-wrap" id="tabela"></div>
+    <div class="abas" role="tablist" aria-label="Áreas do painel">
+      <button type="button" class="btn ghost" id="aba-produtos" role="tab" aria-selected="true" aria-controls="painel-produtos">Produtos</button>
+      <button type="button" class="btn ghost" id="aba-estoque" role="tab" aria-selected="false" aria-controls="painel-estoque">Estoque</button>
+      <button type="button" class="btn ghost" id="aba-categorias" role="tab" aria-selected="false" aria-controls="painel-categorias">Categorias</button>
+      <button type="button" class="btn ghost" id="aba-pedidos" role="tab" aria-selected="false" aria-controls="painel-pedidos">Pedidos</button>
+    </div>
+    <section id="painel-produtos" class="painel-bloco" role="tabpanel" aria-labelledby="aba-produtos">
+      <h2>Produtos</h2>
+      <div id="lista-produtos"></div>
     </section>
-    <section id="pedidos" class="painel-bloco"><h2>Pedidos recentes de exemplo</h2><div class="lista-pedidos" id="lista-pedidos"></div></section>
+    <section id="painel-estoque" class="painel-bloco" role="tabpanel" aria-labelledby="aba-estoque" hidden>
+      <h2>Estoque por SKU</h2>
+      <div class="ferramentas">
+        <input id="busca-estoque" type="search" placeholder="Buscar por nome ou SKU" aria-label="Buscar por nome ou SKU">
+        <select id="filtro-categoria" aria-label="Filtrar por categoria"></select>
+        <select id="filtro-status" aria-label="Filtrar por status"></select>
+      </div>
+      <div id="lista-estoque"></div>
+    </section>
+    <section id="painel-categorias" class="painel-bloco" role="tabpanel" aria-labelledby="aba-categorias" hidden>
+      <h2>Categorias</h2>
+      <div id="lista-categorias"></div>
+    </section>
+    <section id="painel-pedidos" class="painel-bloco" role="tabpanel" aria-labelledby="aba-pedidos" hidden>
+      <h2>Pedidos recentes de exemplo</h2>
+      <div class="lista-pedidos" id="lista-pedidos"></div>
+    </section>
   </main>
 </div>
 <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-hidden="true">
@@ -52,7 +63,7 @@
   </div>
 </div>
 <script src="../config.js"></script>
-<script src="../data/produtos.js"></script>
+<script src="../data/catalogo.js"></script>
 <script src="admin.js"></script>
 </body>
 </html>

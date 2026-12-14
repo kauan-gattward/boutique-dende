@@ -54,7 +54,7 @@ A venda fecha no site, no mesmo desenho do checkout da Nuvemshop. O WhatsApp nã
 
 - Textos da interface em pt-BR.
 - Aviso discreto no topo: produtos, preços, estoques e prazos são exemplos.
-- 24 peças num único arquivo, `data/produtos.js`.
+- 24 peças num único catálogo, `data/catalogo.json`. A loja lê o wrapper `data/catalogo.js`, gerado desse arquivo.
 - Filtros combináveis e ordenação: relevância, novidades, menor preço, maior preço, nome.
 - Busca pelo nome, descrição, marca e SKU.
 - Variação de cor e tamanho, com estoque por combinação. Peça esgotada aparece na grade e não entra no carrinho.
@@ -188,11 +188,19 @@ O CEP no protótipo chama o ViaCEP para mostrar cidade e UF e preencher a rua. S
 O link discreto **Área da loja**, no rodapé, abre `admin/`. É uma vitrine do painel para a conversa com Tay e Dulce. Não há senha, não há gravação e não há pedido real.
 
 - A entrada é o botão **Entrar como demonstração**. Uma flag em `sessionStorage` libera `admin/painel.html`. Sem essa flag, o painel volta para a tela de entrada.
-- Os cards, o gráfico e a lista de pedidos usam números de exemplo. A tabela de estoque lê `data/produtos.js`: cada variação vira uma linha, com foto, coleção, cor, tamanho e quantidade.
-- O selo usa `adminDemo.estoqueBaixoAte` no `config.js` (hoje 2): zero é Esgotado, até esse número é Baixo, acima é Em estoque.
+- Os cards de resumo leem o catálogo: peças somadas, alertas de estoque baixo (1 até `adminDemo.estoqueBaixoAte`, hoje 2) e as variações esgotadas. Vendas e pedidos da lista continuam números de exemplo, com nomes “Cliente exemplo”.
+- As abas seguem o desenho do painel da Nuvemshop: **Produtos** (variações expansíveis, com SKU, preço e estoque), **Estoque** (uma linha por SKU, busca, filtro por categoria e por status, alerta quando o estoque é 2 ou menos), **Categorias** (contagem de produtos, inclusive subcategorias) e **Pedidos**.
 - **Adicionar peça** e **Editar** só abrem um aviso: “Demonstração: nada é salvo”.
 
-Na Nuvemshop isso deixa de ser uma página à parte. O painel da própria plataforma já mostra vendas, pedidos e estoque por variação. O caminho é o admin da conta da loja (Pedidos e Produtos), com os status reais de pagamento e envio. Esta área do protótipo não substitui esse painel e não deve ser indexada.
+Na loja de verdade isso deixa de ser uma página à parte. Tay e Dulce cuidam de produto, estoque, categoria e pedido no admin da própria Nuvemshop. Esta área não substitui esse painel e não deve ser indexada.
+
+### Catálogo no formato da Nuvemshop
+
+A fonte da verdade é `data/catalogo.json`. `data/catalogo.js` só embute esse JSON para o navegador (o `file://` e o GitHub Pages não dependem de um fetch). Não há um segundo cadastro editável.
+
+Cada produto traz identificador de URL, nome, descrição, categoria e subcategoria, tags, marca, SEO, imagens, “exibir na loja” e frete grátis. Os atributos de variação vêm na ordem Tamanho e depois Cor. Peça de tamanho único (acessório) tem só Cor. Cada variação tem SKU `DND-<TIPO>-<MODELO>-<COR>-<TAM>`, preço, estoque, peso e medidas de exemplo. O peso aparece na simulação de frete só como texto. O preço da tabela por região não muda.
+
+Para regenerar o wrapper e a planilha: `node scripts/gerar-csv-nuvemshop.mjs`. O passo a passo da importação está em `nuvemshop/LEIAME.md`.
 
 ### WhatsApp — só atendimento
 
@@ -206,17 +214,9 @@ Quando a loja na Nuvemshop estiver aceita, em Configurações → Domínios, apo
 
 ### Migração dos produtos por CSV
 
-Não subir o `data/produtos.js`. Ele é exemplo.
+Não subir o catálogo de exemplo como se fosse o estoque da loja. O arquivo pronto para a conversa é `nuvemshop/produtos-importacao.csv`, gerado de `data/catalogo.json`.
 
-Quando o catálogo real existir:
-
-1. Cadastrar um produto completo à mão (foto, preço, peso, medidas, cor, tamanho, estoque). A importação em massa costuma exigir isso, e nem todo plano inclui a planilha. Conferir em Planos e preços.
-2. Exportar a planilha modelo em Produtos → Importar e exportar.
-3. Uma linha por combinação. Repetir o nome do produto e mudar só Cor e Tamanho. Até 3 colunas de variação.
-4. Preço com o formato da planilha, estoque, SKU, categoria (Verão, Resort, Festa & Ocasiões, Acessórios).
-5. Peso em quilogramas com ponto (`0.280`) e medidas em centímetros. Sem isso o Correios não calcula.
-6. Imagens por URL pública, ou subir as fotos depois no painel. As fotos do Instagram servem de referência; o ideal é foto da peça.
-7. Importar em lotes se o arquivo crescer. A própria Nuvemshop sugere não passar de muitas milhares de linhas por envio.
+Quando o catálogo real existir, trocar fotos, preços, estoque, pesos, medidas, SEO e marcas antes de importar. O caminho no painel e o que a central de ajuda confirma estão em `nuvemshop/LEIAME.md`. A importação em massa não está em todos os planos. Categorias precisam existir antes. A planilha não envia foto.
 
 Ajuda oficial usada como base:
 

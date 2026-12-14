@@ -1,0 +1,2873 @@
+{
+  "fonteDaVerdade": "data/catalogo.json",
+  "aviso": "Catálogo de exemplo. Não é o estoque da Boutique Dendê. Preços, SKUs, pesos, medidas e estoques são ilustrativos.",
+  "consultaLayoutCsv": {
+    "url": "https://atendimento.nuvemshop.com.br/pt_BR/importar-e-exportar-produtos/como-preencher-os-campos-da-planilha-de-carga-em-massa",
+    "atualizacaoDoArtigo": "2026-11-23",
+    "consultadoEm": "2026-12-14"
+  },
+  "conferencia": {
+    "produtos": 24,
+    "variacoes": 103,
+    "pecas": 461,
+    "alertasBaixos": 8,
+    "esgotados": 2
+  },
+  "categorias": [
+    {
+      "id": "verao",
+      "nome": "Verão",
+      "subcategorias": [
+        {
+          "id": "verao-moda-praia",
+          "nome": "Moda praia"
+        },
+        {
+          "id": "verao-sobreposicoes",
+          "nome": "Sobreposições"
+        },
+        {
+          "id": "verao-vestidos",
+          "nome": "Vestidos"
+        }
+      ]
+    },
+    {
+      "id": "resort",
+      "nome": "Resort",
+      "subcategorias": [
+        {
+          "id": "resort-saidas",
+          "nome": "Saídas"
+        },
+        {
+          "id": "resort-saias",
+          "nome": "Saias"
+        },
+        {
+          "id": "resort-camisas",
+          "nome": "Camisas"
+        },
+        {
+          "id": "resort-conjuntos",
+          "nome": "Conjuntos"
+        },
+        {
+          "id": "resort-vestidos",
+          "nome": "Vestidos"
+        }
+      ]
+    },
+    {
+      "id": "festa",
+      "nome": "Festa & Ocasiões",
+      "subcategorias": [
+        {
+          "id": "festa-vestidos",
+          "nome": "Vestidos"
+        },
+        {
+          "id": "festa-conjuntos",
+          "nome": "Conjuntos"
+        }
+      ]
+    },
+    {
+      "id": "acessorios",
+      "nome": "Acessórios",
+      "subcategorias": [
+        {
+          "id": "acessorios-colares",
+          "nome": "Colares"
+        },
+        {
+          "id": "acessorios-bolsas",
+          "nome": "Bolsas"
+        },
+        {
+          "id": "acessorios-chapeus",
+          "nome": "Chapéus"
+        },
+        {
+          "id": "acessorios-cintos",
+          "nome": "Cintos"
+        },
+        {
+          "id": "acessorios-pulseiras",
+          "nome": "Pulseiras"
+        }
+      ]
+    }
+  ],
+  "produtos": [
+    {
+      "id": "body-floral-feline",
+      "nome": "Body floral",
+      "descricao": "Body de alças com estampa floral em azul e verde, o mesmo look do kimono leve. A marca Feline aparece na foto publicada pela loja.",
+      "categorias": [
+        "verao"
+      ],
+      "subcategoria": "verao-moda-praia",
+      "tags": [
+        "novidade",
+        "destaque",
+        "verao-moda-praia"
+      ],
+      "marca": "Feline",
+      "marcaNaFoto": true,
+      "seo": {
+        "titulo": "Body floral · Boutique Dendê",
+        "descricao": "Body de alças com estampa floral em azul e verde, o mesmo look do kimono leve. A marca Feline aparece na foto publicada pela loja."
+      },
+      "url": "body-floral-feline",
+      "imagens": [
+        {
+          "src": "assets/post05.jpg",
+          "alt": "Body floral azul e kimono leve, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-BDY-FLORAL-AZ-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Azul"
+          },
+          "cor": "Azul",
+          "hex": "#2F7C86",
+          "tamanho": "PP",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-AZ-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Azul"
+          },
+          "cor": "Azul",
+          "hex": "#2F7C86",
+          "tamanho": "P",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-AZ-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Azul"
+          },
+          "cor": "Azul",
+          "hex": "#2F7C86",
+          "tamanho": "M",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-AZ-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Azul"
+          },
+          "cor": "Azul",
+          "hex": "#2F7C86",
+          "tamanho": "G",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-AZ-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Azul"
+          },
+          "cor": "Azul",
+          "hex": "#2F7C86",
+          "tamanho": "GG",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-VD-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Verde-água"
+          },
+          "cor": "Verde-água",
+          "hex": "#7EAE90",
+          "tamanho": "PP",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-VD-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Verde-água"
+          },
+          "cor": "Verde-água",
+          "hex": "#7EAE90",
+          "tamanho": "P",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-VD-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Verde-água"
+          },
+          "cor": "Verde-água",
+          "hex": "#7EAE90",
+          "tamanho": "M",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-VD-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Verde-água"
+          },
+          "cor": "Verde-água",
+          "hex": "#7EAE90",
+          "tamanho": "G",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BDY-FLORAL-VD-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Verde-água"
+          },
+          "cor": "Verde-água",
+          "hex": "#7EAE90",
+          "tamanho": "GG",
+          "preco": 298,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.18,
+          "alturaCm": 2,
+          "larguraCm": 20,
+          "comprimentoCm": 25,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "kimono-leve-feline",
+      "nome": "Kimono leve estampado",
+      "descricao": "Kimono aberto e leve; a mesma foto do body floral, para sobrepor o maiô ou o biquíni nos dias de sol.",
+      "categorias": [
+        "verao"
+      ],
+      "subcategoria": "verao-sobreposicoes",
+      "tags": [
+        "novidade",
+        "verao-sobreposicoes"
+      ],
+      "marca": "Feline",
+      "marcaNaFoto": true,
+      "seo": {
+        "titulo": "Kimono leve estampado · Boutique Dendê",
+        "descricao": "Kimono aberto e leve; a mesma foto do body floral, para sobrepor o maiô ou o biquíni nos dias de sol."
+      },
+      "url": "kimono-leve-feline",
+      "imagens": [
+        {
+          "src": "assets/post05.jpg",
+          "alt": "Kimono leve estampado sobre o body, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-KIM-LEVE-ES-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "P",
+          "preco": 259,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.22,
+          "alturaCm": 3,
+          "larguraCm": 25,
+          "comprimentoCm": 30,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-KIM-LEVE-ES-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "M",
+          "preco": 259,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.22,
+          "alturaCm": 3,
+          "larguraCm": 25,
+          "comprimentoCm": 30,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-KIM-LEVE-ES-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "G",
+          "preco": 259,
+          "precoPromocional": null,
+          "estoque": 2,
+          "pesoKg": 0.22,
+          "alturaCm": 3,
+          "larguraCm": 25,
+          "comprimentoCm": 30,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "biquini-conchas",
+      "nome": "Biquíni conchas",
+      "descricao": "Biquíni de cortininha com conchas na lateral, em azul petróleo. Foto de detalhe publicada no Instagram da loja.",
+      "categorias": [
+        "verao"
+      ],
+      "subcategoria": "verao-moda-praia",
+      "tags": [
+        "destaque",
+        "verao-moda-praia"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Biquíni conchas · Boutique Dendê",
+        "descricao": "Biquíni de cortininha com conchas na lateral, em azul petróleo. Foto de detalhe publicada no Instagram da loja."
+      },
+      "url": "biquini-conchas",
+      "imagens": [
+        {
+          "src": "assets/post03.jpg",
+          "alt": "Biquíni com detalhes de conchas, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-BIQ-CONCH-AP-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Azul petróleo"
+          },
+          "cor": "Azul petróleo",
+          "hex": "#1F6A6A",
+          "tamanho": "P",
+          "preco": 219,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.15,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-CONCH-AP-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Azul petróleo"
+          },
+          "cor": "Azul petróleo",
+          "hex": "#1F6A6A",
+          "tamanho": "M",
+          "preco": 219,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.15,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-CONCH-AP-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Azul petróleo"
+          },
+          "cor": "Azul petróleo",
+          "hex": "#1F6A6A",
+          "tamanho": "G",
+          "preco": 219,
+          "precoPromocional": null,
+          "estoque": 1,
+          "pesoKg": 0.15,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "biquini-tomara-que-caia",
+      "nome": "Biquíni tomara que caia",
+      "descricao": "Top tomara que caia de estampa listrada e paisley, o biquíni da foto da saia de amarrar.",
+      "categorias": [
+        "verao"
+      ],
+      "subcategoria": "verao-moda-praia",
+      "tags": [
+        "verao-moda-praia"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Biquíni tomara que caia · Boutique Dendê",
+        "descricao": "Top tomara que caia de estampa listrada e paisley, o biquíni da foto da saia de amarrar."
+      },
+      "url": "biquini-tomara-que-caia",
+      "imagens": [
+        {
+          "src": "assets/post08.jpg",
+          "alt": "Biquíni tomara que caia estampado com saia amarração, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-BIQ-TOMAR-ES-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "P",
+          "preco": 239,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-TOMAR-ES-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "M",
+          "preco": 239,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-TOMAR-ES-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "G",
+          "preco": 239,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "biquini-listras",
+      "nome": "Biquíni listras amarração",
+      "descricao": "Biquíni de listras com amarração na lateral, da foto da camisa estampada aberta.",
+      "categorias": [
+        "verao"
+      ],
+      "subcategoria": "verao-moda-praia",
+      "tags": [
+        "novidade",
+        "verao-moda-praia"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Biquíni listras amarração · Boutique Dendê",
+        "descricao": "Biquíni de listras com amarração na lateral, da foto da camisa estampada aberta."
+      },
+      "url": "biquini-listras",
+      "imagens": [
+        {
+          "src": "assets/post12.jpg",
+          "alt": "Biquíni de listras com amarração e camisa estampada, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-BIQ-LISTR-LI-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Listrado"
+          },
+          "cor": "Listrado",
+          "hex": "#8E5A4A",
+          "tamanho": "P",
+          "preco": 229,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-LISTR-LI-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Listrado"
+          },
+          "cor": "Listrado",
+          "hex": "#8E5A4A",
+          "tamanho": "M",
+          "preco": 229,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-LISTR-LI-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Listrado"
+          },
+          "cor": "Listrado",
+          "hex": "#8E5A4A",
+          "tamanho": "G",
+          "preco": 229,
+          "precoPromocional": null,
+          "estoque": 0,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-LISTR-MR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "P",
+          "preco": 229,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-LISTR-MR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "M",
+          "preco": 229,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-BIQ-LISTR-MR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "G",
+          "preco": 229,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.16,
+          "alturaCm": 3,
+          "larguraCm": 18,
+          "comprimentoCm": 22,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "vestido-curto-alcas-branco",
+      "nome": "Vestido curto de alças",
+      "descricao": "Vestido curto branco de alças finas, um dos looks brancos do mosaico publicado pela loja.",
+      "categorias": [
+        "verao"
+      ],
+      "subcategoria": "verao-vestidos",
+      "tags": [
+        "novidade",
+        "verao-vestidos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Vestido curto de alças · Boutique Dendê",
+        "descricao": "Vestido curto branco de alças finas, um dos looks brancos do mosaico publicado pela loja."
+      },
+      "url": "vestido-curto-alcas-branco",
+      "imagens": [
+        {
+          "src": "assets/post09.jpg",
+          "alt": "Looks brancos de vestido curto e conjunto com recorte, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-VES-ALCAS-BR-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "PP",
+          "preco": 269,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.32,
+          "alturaCm": 4,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-ALCAS-BR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "P",
+          "preco": 269,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.32,
+          "alturaCm": 4,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-ALCAS-BR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "M",
+          "preco": 269,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.32,
+          "alturaCm": 4,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-ALCAS-BR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "G",
+          "preco": 269,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.32,
+          "alturaCm": 4,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-ALCAS-BR-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "GG",
+          "preco": 269,
+          "precoPromocional": null,
+          "estoque": 1,
+          "pesoKg": 0.32,
+          "alturaCm": 4,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "saida-praia-listrada",
+      "nome": "Saída de praia listrada",
+      "descricao": "Saída listrada para ir da praia ao jantar, no espírito da coleção Resort.",
+      "categorias": [
+        "resort"
+      ],
+      "subcategoria": "resort-saidas",
+      "tags": [
+        "destaque",
+        "resort-saidas"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Saída de praia listrada · Boutique Dendê",
+        "descricao": "Saída listrada para ir da praia ao jantar, no espírito da coleção Resort."
+      },
+      "url": "saida-praia-listrada",
+      "imagens": [
+        {
+          "src": "assets/post08.jpg",
+          "alt": "Saída de praia listrada amarrada na cintura, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-SAI-PRAIA-ES-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "P",
+          "preco": 199,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.25,
+          "alturaCm": 3,
+          "larguraCm": 25,
+          "comprimentoCm": 30,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-SAI-PRAIA-ES-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "M",
+          "preco": 199,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.25,
+          "alturaCm": 3,
+          "larguraCm": 25,
+          "comprimentoCm": 30,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-SAI-PRAIA-ES-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "G",
+          "preco": 199,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.25,
+          "alturaCm": 3,
+          "larguraCm": 25,
+          "comprimentoCm": 30,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "saia-amarracao-listras",
+      "nome": "Saia amarração listras",
+      "descricao": "Saia longa de amarrar na cintura, com listras e arabescos. A mesma foto também ilustra a saída e o biquíni, de propósito neste catálogo de exemplo.",
+      "categorias": [
+        "resort"
+      ],
+      "subcategoria": "resort-saias",
+      "tags": [
+        "novidade",
+        "resort-saias"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Saia amarração listras · Boutique Dendê",
+        "descricao": "Saia longa de amarrar na cintura, com listras e arabescos. A mesma foto também ilustra a saída e o biquíni, de propósito neste catálogo de exemplo."
+      },
+      "url": "saia-amarracao-listras",
+      "imagens": [
+        {
+          "src": "assets/post08.jpg",
+          "alt": "Saia longa amarrada com listras e estampa, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-SAI-AMARR-ES-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "P",
+          "preco": 249,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.28,
+          "alturaCm": 3,
+          "larguraCm": 24,
+          "comprimentoCm": 32,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-SAI-AMARR-ES-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "M",
+          "preco": 249,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.28,
+          "alturaCm": 3,
+          "larguraCm": 24,
+          "comprimentoCm": 32,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-SAI-AMARR-ES-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "G",
+          "preco": 249,
+          "precoPromocional": null,
+          "estoque": 1,
+          "pesoKg": 0.28,
+          "alturaCm": 3,
+          "larguraCm": 24,
+          "comprimentoCm": 32,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-SAI-AMARR-MR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "P",
+          "preco": 249,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.28,
+          "alturaCm": 3,
+          "larguraCm": 24,
+          "comprimentoCm": 32,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-SAI-AMARR-MR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "M",
+          "preco": 249,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.28,
+          "alturaCm": 3,
+          "larguraCm": 24,
+          "comprimentoCm": 32,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-SAI-AMARR-MR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "G",
+          "preco": 249,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.28,
+          "alturaCm": 3,
+          "larguraCm": 24,
+          "comprimentoCm": 32,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "camisa-estampada",
+      "nome": "Camisa estampada aberta",
+      "descricao": "Camisa ampla de mangas longas, estampa de paisley e listras, para usar aberta por cima do biquíni.",
+      "categorias": [
+        "resort"
+      ],
+      "subcategoria": "resort-camisas",
+      "tags": [
+        "novidade",
+        "resort-camisas"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Camisa estampada aberta · Boutique Dendê",
+        "descricao": "Camisa ampla de mangas longas, estampa de paisley e listras, para usar aberta por cima do biquíni."
+      },
+      "url": "camisa-estampada",
+      "imagens": [
+        {
+          "src": "assets/post12.jpg",
+          "alt": "Camisa estampada aberta sobre biquíni, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-CAM-ABERT-ES-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "P",
+          "preco": 279,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.3,
+          "alturaCm": 3,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CAM-ABERT-ES-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "M",
+          "preco": 279,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.3,
+          "alturaCm": 3,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CAM-ABERT-ES-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "G",
+          "preco": 279,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.3,
+          "alturaCm": 3,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CAM-ABERT-ES-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Estampa"
+          },
+          "cor": "Estampa",
+          "hex": "#C4A574",
+          "tamanho": "GG",
+          "preco": 279,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.3,
+          "alturaCm": 3,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "conjunto-cropped-saia-branco",
+      "nome": "Conjunto cropped e saia",
+      "descricao": "Cropped de alças e saia longa branca, o look das ruas de pedra. Foto de referência do hero da landing.",
+      "categorias": [
+        "resort"
+      ],
+      "subcategoria": "resort-conjuntos",
+      "tags": [
+        "destaque",
+        "dia-das-maes",
+        "resort-conjuntos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Conjunto cropped e saia · Boutique Dendê",
+        "descricao": "Cropped de alças e saia longa branca, o look das ruas de pedra. Foto de referência do hero da landing."
+      },
+      "url": "conjunto-cropped-saia-branco",
+      "imagens": [
+        {
+          "src": "assets/post07.jpg",
+          "alt": "Look branco de cropped e saia longa nas ruas de pedra, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [
+        "dia-das-maes"
+      ],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-CON-BRANC-BR-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "PP",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-BR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "P",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-BR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "M",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-BR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "G",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-BR-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "GG",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-OF-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "PP",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-OF-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "P",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-OF-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "M",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-OF-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "G",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-BRANC-OF-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "GG",
+          "preco": 359,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.55,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "vestido-recorte-branco",
+      "nome": "Vestido curto com recorte",
+      "descricao": "Vestido branco curto com recorte na cintura, outro dos looks brancos do mosaico da loja.",
+      "categorias": [
+        "resort"
+      ],
+      "subcategoria": "resort-vestidos",
+      "tags": [
+        "novidade",
+        "resort-vestidos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Vestido curto com recorte · Boutique Dendê",
+        "descricao": "Vestido branco curto com recorte na cintura, outro dos looks brancos do mosaico da loja."
+      },
+      "url": "vestido-recorte-branco",
+      "imagens": [
+        {
+          "src": "assets/post09.jpg",
+          "alt": "Vestido branco curto com recorte na cintura, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-VES-RECOR-BR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "P",
+          "preco": 289,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.34,
+          "alturaCm": 4,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-RECOR-BR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "M",
+          "preco": 289,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.34,
+          "alturaCm": 4,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-RECOR-BR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "G",
+          "preco": 289,
+          "precoPromocional": null,
+          "estoque": 1,
+          "pesoKg": 0.34,
+          "alturaCm": 4,
+          "larguraCm": 26,
+          "comprimentoCm": 34,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "vestido-evase-renda",
+      "nome": "Vestido evasê de renda",
+      "descricao": "Vestido curto evasê com corpo de renda e manga leve. A bolsa de palha da mesma foto está listada à parte, nos acessórios.",
+      "categorias": [
+        "festa"
+      ],
+      "subcategoria": "festa-vestidos",
+      "tags": [
+        "dia-das-maes",
+        "festa-vestidos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Vestido evasê de renda · Boutique Dendê",
+        "descricao": "Vestido curto evasê com corpo de renda e manga leve. A bolsa de palha da mesma foto está listada à parte, nos acessórios."
+      },
+      "url": "vestido-evase-renda",
+      "imagens": [
+        {
+          "src": "assets/post04.jpg",
+          "alt": "Vestido branco curto com renda e bolsa de palha, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [
+        "dia-das-maes"
+      ],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-VES-RENDA-OF-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "PP",
+          "preco": 329,
+          "precoPromocional": null,
+          "estoque": 1,
+          "pesoKg": 0.38,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 35,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-RENDA-OF-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "P",
+          "preco": 329,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.38,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 35,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-RENDA-OF-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "M",
+          "preco": 329,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.38,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 35,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-RENDA-OF-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "G",
+          "preco": 329,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.38,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 35,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-RENDA-OF-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "GG",
+          "preco": 329,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.38,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 35,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "vestido-longo-listras-terra",
+      "nome": "Vestido longo listras terra",
+      "descricao": "Vestido longo de alças com listras verticais em terracota, pêssego e azul. Uma das fotos de look da loja.",
+      "categorias": [
+        "festa"
+      ],
+      "subcategoria": "festa-vestidos",
+      "tags": [
+        "novidade",
+        "destaque",
+        "desfile",
+        "festa-vestidos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Vestido longo listras terra · Boutique Dendê",
+        "descricao": "Vestido longo de alças com listras verticais em terracota, pêssego e azul. Uma das fotos de look da loja."
+      },
+      "url": "vestido-longo-listras-terra",
+      "imagens": [
+        {
+          "src": "assets/post01.jpg",
+          "alt": "Vestido longo com listras em tons de terra, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [
+        "desfile"
+      ],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-VES-LTERA-TE-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "PP",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-TE-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "P",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-TE-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "M",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-TE-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "G",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-TE-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "GG",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-AR-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Areia"
+          },
+          "cor": "Areia",
+          "hex": "#E6D2B0",
+          "tamanho": "PP",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-AR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Areia"
+          },
+          "cor": "Areia",
+          "hex": "#E6D2B0",
+          "tamanho": "P",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-AR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Areia"
+          },
+          "cor": "Areia",
+          "hex": "#E6D2B0",
+          "tamanho": "M",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-AR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Areia"
+          },
+          "cor": "Areia",
+          "hex": "#E6D2B0",
+          "tamanho": "G",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LTERA-AR-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Areia"
+          },
+          "cor": "Areia",
+          "hex": "#E6D2B0",
+          "tamanho": "GG",
+          "preco": 459,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "vestido-longo-babados",
+      "nome": "Vestido longo de babados",
+      "descricao": "Vestido longo de alças com listras em tijolo e babados na cintura, usado com a bolsa rede.",
+      "categorias": [
+        "festa"
+      ],
+      "subcategoria": "festa-vestidos",
+      "tags": [
+        "destaque",
+        "desfile",
+        "festa-vestidos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Vestido longo de babados · Boutique Dendê",
+        "descricao": "Vestido longo de alças com listras em tijolo e babados na cintura, usado com a bolsa rede."
+      },
+      "url": "vestido-longo-babados",
+      "imagens": [
+        {
+          "src": "assets/post06.jpg",
+          "alt": "Vestido longo listrado com babados, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [
+        "desfile"
+      ],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-VES-BABAD-TJ-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Tijolo"
+          },
+          "cor": "Tijolo",
+          "hex": "#A84832",
+          "tamanho": "PP",
+          "preco": 489,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.5,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-BABAD-TJ-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Tijolo"
+          },
+          "cor": "Tijolo",
+          "hex": "#A84832",
+          "tamanho": "P",
+          "preco": 489,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.5,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-BABAD-TJ-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Tijolo"
+          },
+          "cor": "Tijolo",
+          "hex": "#A84832",
+          "tamanho": "M",
+          "preco": 489,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.5,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-BABAD-TJ-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Tijolo"
+          },
+          "cor": "Tijolo",
+          "hex": "#A84832",
+          "tamanho": "G",
+          "preco": 489,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.5,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-BABAD-TJ-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Tijolo"
+          },
+          "cor": "Tijolo",
+          "hex": "#A84832",
+          "tamanho": "GG",
+          "preco": 489,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.5,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "vestido-longo-listras-navy",
+      "nome": "Vestido longo listras navy",
+      "descricao": "Vestido longo listrado em marinho e branco, fotografado dentro da Boutique Dendê, com o chapéu de palha.",
+      "categorias": [
+        "festa"
+      ],
+      "subcategoria": "festa-vestidos",
+      "tags": [
+        "desfile",
+        "festa-vestidos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Vestido longo listras navy · Boutique Dendê",
+        "descricao": "Vestido longo listrado em marinho e branco, fotografado dentro da Boutique Dendê, com o chapéu de palha."
+      },
+      "url": "vestido-longo-listras-navy",
+      "imagens": [
+        {
+          "src": "assets/post10.jpg",
+          "alt": "Vestido longo listrado em azul-marinho no interior da loja, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [
+        "desfile"
+      ],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-VES-LNAVY-MR-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "PP",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-MR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "P",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-MR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "M",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-MR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "G",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-MR-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "GG",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-BR-PP",
+          "atributos": {
+            "Tamanho": "PP",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "PP",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-BR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "P",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-BR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "M",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-BR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "G",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-LNAVY-BR-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Branco"
+          },
+          "cor": "Branco",
+          "hex": "#F7F4EF",
+          "tamanho": "GG",
+          "preco": 469,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.48,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "vestido-listrado-dress-to",
+      "nome": "Vestido listrado",
+      "descricao": "Vestido de listras navy e off-white. A foto do Instagram traz a marca Dress To. O colar da mesma imagem está em Acessórios.",
+      "categorias": [
+        "festa"
+      ],
+      "subcategoria": "festa-vestidos",
+      "tags": [
+        "dia-das-maes",
+        "festa-vestidos"
+      ],
+      "marca": "Dress To",
+      "marcaNaFoto": true,
+      "seo": {
+        "titulo": "Vestido listrado · Boutique Dendê",
+        "descricao": "Vestido de listras navy e off-white. A foto do Instagram traz a marca Dress To. O colar da mesma imagem está em Acessórios."
+      },
+      "url": "vestido-listrado-dress-to",
+      "imagens": [
+        {
+          "src": "assets/post11.jpg",
+          "alt": "Decote listrado e colar com pingente dourado, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [
+        "dia-das-maes"
+      ],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-VES-DRESS-MR-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "P",
+          "preco": 389,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.4,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 36,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-DRESS-MR-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "M",
+          "preco": 389,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.4,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 36,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-DRESS-MR-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Marinho"
+          },
+          "cor": "Marinho",
+          "hex": "#1E2A44",
+          "tamanho": "G",
+          "preco": 389,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.4,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 36,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-DRESS-OF-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "P",
+          "preco": 389,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.4,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 36,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-DRESS-OF-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "M",
+          "preco": 389,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.4,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 36,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-VES-DRESS-OF-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Off-white"
+          },
+          "cor": "Off-white",
+          "hex": "#F3E6D4",
+          "tamanho": "G",
+          "preco": 389,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.4,
+          "alturaCm": 4,
+          "larguraCm": 28,
+          "comprimentoCm": 36,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "conjunto-terracota",
+      "nome": "Conjunto terracota",
+      "descricao": "Conjunto em terracota de manga longa e calça reta, num dos registros de bastidor publicados pela loja.",
+      "categorias": [
+        "festa"
+      ],
+      "subcategoria": "festa-conjuntos",
+      "tags": [
+        "festa-conjuntos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Conjunto terracota · Boutique Dendê",
+        "descricao": "Conjunto em terracota de manga longa e calça reta, num dos registros de bastidor publicados pela loja."
+      },
+      "url": "conjunto-terracota",
+      "imagens": [
+        {
+          "src": "assets/post02.jpg",
+          "alt": "Conjunto terracota de manga longa, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Tamanho",
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-CON-TERRA-TE-P",
+          "atributos": {
+            "Tamanho": "P",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "P",
+          "preco": 419,
+          "precoPromocional": null,
+          "estoque": 1,
+          "pesoKg": 0.58,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-TERRA-TE-M",
+          "atributos": {
+            "Tamanho": "M",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "M",
+          "preco": 419,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.58,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-TERRA-TE-G",
+          "atributos": {
+            "Tamanho": "G",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "G",
+          "preco": 419,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.58,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        },
+        {
+          "sku": "DND-CON-TERRA-TE-GG",
+          "atributos": {
+            "Tamanho": "GG",
+            "Cor": "Terracota"
+          },
+          "cor": "Terracota",
+          "hex": "#C4623A",
+          "tamanho": "GG",
+          "preco": 419,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.58,
+          "alturaCm": 5,
+          "larguraCm": 30,
+          "comprimentoCm": 40,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "colar-pingente-dourado",
+      "nome": "Colar pingente dourado",
+      "descricao": "Colar de aro com pingente dourado em formato de peixe, o close publicado no Instagram da loja.",
+      "categorias": [
+        "acessorios"
+      ],
+      "subcategoria": "acessorios-colares",
+      "tags": [
+        "destaque",
+        "dia-das-maes",
+        "acessorios-colares"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Colar pingente dourado · Boutique Dendê",
+        "descricao": "Colar de aro com pingente dourado em formato de peixe, o close publicado no Instagram da loja."
+      },
+      "url": "colar-pingente-dourado",
+      "imagens": [
+        {
+          "src": "assets/post11.jpg",
+          "alt": "Colar dourado com pingente, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [
+        "dia-das-maes"
+      ],
+      "atributos": [
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-COL-PINGE-DO-UN",
+          "atributos": {
+            "Cor": "Dourado"
+          },
+          "cor": "Dourado",
+          "hex": "#C6A15B",
+          "tamanho": "Único",
+          "preco": 169,
+          "precoPromocional": null,
+          "estoque": 4,
+          "pesoKg": 0.05,
+          "alturaCm": 2,
+          "larguraCm": 8,
+          "comprimentoCm": 10,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "bolsa-palha-croche",
+      "nome": "Bolsa de palha crochê",
+      "descricao": "Bolsa de palha em crochê com alças de couro, a que aparece com o vestido de renda.",
+      "categorias": [
+        "acessorios"
+      ],
+      "subcategoria": "acessorios-bolsas",
+      "tags": [
+        "acessorios-bolsas"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Bolsa de palha crochê · Boutique Dendê",
+        "descricao": "Bolsa de palha em crochê com alças de couro, a que aparece com o vestido de renda."
+      },
+      "url": "bolsa-palha-croche",
+      "imagens": [
+        {
+          "src": "assets/post04.jpg",
+          "alt": "Bolsa de palha de crochê com vestido branco, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-BOL-PALHA-NT-UN",
+          "atributos": {
+            "Cor": "Natural"
+          },
+          "cor": "Natural",
+          "hex": "#D7B98A",
+          "tamanho": "Único",
+          "preco": 179,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.35,
+          "alturaCm": 12,
+          "larguraCm": 28,
+          "comprimentoCm": 32,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "bolsa-rede-ambar",
+      "nome": "Bolsa rede âmbar",
+      "descricao": "Bolsa rede no tom âmbar, vista com o vestido de babados e com o look branco das ruas de pedra.",
+      "categorias": [
+        "acessorios"
+      ],
+      "subcategoria": "acessorios-bolsas",
+      "tags": [
+        "acessorios-bolsas"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Bolsa rede âmbar · Boutique Dendê",
+        "descricao": "Bolsa rede no tom âmbar, vista com o vestido de babados e com o look branco das ruas de pedra."
+      },
+      "url": "bolsa-rede-ambar",
+      "imagens": [
+        {
+          "src": "assets/post06.jpg",
+          "alt": "Bolsa rede âmbar com vestido longo listrado, foto do Instagram da Boutique Dendê"
+        },
+        {
+          "src": "assets/post07.jpg",
+          "alt": "Bolsa rede âmbar com look branco, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-BOL-REDEA-AM-UN",
+          "atributos": {
+            "Cor": "Âmbar"
+          },
+          "cor": "Âmbar",
+          "hex": "#C47A2C",
+          "tamanho": "Único",
+          "preco": 149,
+          "precoPromocional": null,
+          "estoque": 5,
+          "pesoKg": 0.2,
+          "alturaCm": 8,
+          "larguraCm": 22,
+          "comprimentoCm": 28,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "chapeu-palha",
+      "nome": "Chapéu de palha",
+      "descricao": "Chapéu de palha de aba larga, fotografado no interior da Boutique Dendê.",
+      "categorias": [
+        "acessorios"
+      ],
+      "subcategoria": "acessorios-chapeus",
+      "tags": [
+        "novidade",
+        "acessorios-chapeus"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Chapéu de palha · Boutique Dendê",
+        "descricao": "Chapéu de palha de aba larga, fotografado no interior da Boutique Dendê."
+      },
+      "url": "chapeu-palha",
+      "imagens": [
+        {
+          "src": "assets/post10.jpg",
+          "alt": "Chapéu de palha na loja, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-CHA-PALHA-NT-UN",
+          "atributos": {
+            "Cor": "Natural"
+          },
+          "cor": "Natural",
+          "hex": "#D7B98A",
+          "tamanho": "Único",
+          "preco": 139,
+          "precoPromocional": null,
+          "estoque": 2,
+          "pesoKg": 0.25,
+          "alturaCm": 12,
+          "larguraCm": 35,
+          "comprimentoCm": 35,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "cinto-conchas",
+      "nome": "Cinto de conchas",
+      "descricao": "Cinto de conchas visto no detalhe do biquíni. Neste exemplo o estoque está zerado, para mostrar a peça esgotada.",
+      "categorias": [
+        "acessorios"
+      ],
+      "subcategoria": "acessorios-cintos",
+      "tags": [
+        "acessorios-cintos"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Cinto de conchas · Boutique Dendê",
+        "descricao": "Cinto de conchas visto no detalhe do biquíni. Neste exemplo o estoque está zerado, para mostrar a peça esgotada."
+      },
+      "url": "cinto-conchas",
+      "imagens": [
+        {
+          "src": "assets/post03.jpg",
+          "alt": "Detalhe de conchas do biquíni, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-CIN-CONCH-NT-UN",
+          "atributos": {
+            "Cor": "Natural"
+          },
+          "cor": "Natural",
+          "hex": "#D7B98A",
+          "tamanho": "Único",
+          "preco": 119,
+          "precoPromocional": null,
+          "estoque": 0,
+          "pesoKg": 0.12,
+          "alturaCm": 2,
+          "larguraCm": 8,
+          "comprimentoCm": 20,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "colar-corrente-fina",
+      "nome": "Colar corrente fina",
+      "descricao": "Corrente fina dourada que acompanha o vestido longo de listras terra na foto da loja.",
+      "categorias": [
+        "acessorios"
+      ],
+      "subcategoria": "acessorios-colares",
+      "tags": [
+        "acessorios-colares"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Colar corrente fina · Boutique Dendê",
+        "descricao": "Corrente fina dourada que acompanha o vestido longo de listras terra na foto da loja."
+      },
+      "url": "colar-corrente-fina",
+      "imagens": [
+        {
+          "src": "assets/post01.jpg",
+          "alt": "Colar fino usado com vestido longo listrado, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-COL-FINA-DO-UN",
+          "atributos": {
+            "Cor": "Dourado"
+          },
+          "cor": "Dourado",
+          "hex": "#C6A15B",
+          "tamanho": "Único",
+          "preco": 129,
+          "precoPromocional": null,
+          "estoque": 3,
+          "pesoKg": 0.04,
+          "alturaCm": 2,
+          "larguraCm": 8,
+          "comprimentoCm": 10,
+          "codigoBarras": ""
+        }
+      ]
+    },
+    {
+      "id": "pulseiras-turquesa",
+      "nome": "Pulseiras turquesa",
+      "descricao": "Conjunto de pulseiras turquesa que aparece nos looks brancos e no vestido de babados. A foto mostra o look inteiro, não a pulseira isolada.",
+      "categorias": [
+        "acessorios"
+      ],
+      "subcategoria": "acessorios-pulseiras",
+      "tags": [
+        "acessorios-pulseiras"
+      ],
+      "marca": "",
+      "marcaNaFoto": false,
+      "seo": {
+        "titulo": "Pulseiras turquesa · Boutique Dendê",
+        "descricao": "Conjunto de pulseiras turquesa que aparece nos looks brancos e no vestido de babados. A foto mostra o look inteiro, não a pulseira isolada."
+      },
+      "url": "pulseiras-turquesa",
+      "imagens": [
+        {
+          "src": "assets/post07.jpg",
+          "alt": "Pulseiras turquesa no pulso, no look branco, foto do Instagram da Boutique Dendê"
+        }
+      ],
+      "exibirNaLoja": true,
+      "freteGratis": false,
+      "colecoes": [],
+      "atributos": [
+        "Cor"
+      ],
+      "sexo": "Feminino",
+      "faixaEtaria": "Adulto",
+      "produtoFisico": true,
+      "variacoes": [
+        {
+          "sku": "DND-PUL-TURQU-TQ-UN",
+          "atributos": {
+            "Cor": "Turquesa"
+          },
+          "cor": "Turquesa",
+          "hex": "#3AA6A0",
+          "tamanho": "Único",
+          "preco": 89,
+          "precoPromocional": null,
+          "estoque": 6,
+          "pesoKg": 0.04,
+          "alturaCm": 2,
+          "larguraCm": 8,
+          "comprimentoCm": 8,
+          "codigoBarras": ""
+        }
+      ]
+    }
+  ]
+}

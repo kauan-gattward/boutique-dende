@@ -174,7 +174,7 @@
         alt: "Colar dourado"
       }
     ],
-    /* Marcas e destaques citados na landing. A ligação com cada peça de exemplo está em data/produtos.js. */
+    /* Marcas e destaques citados na landing. A ligação com cada peça de exemplo está em data/catalogo.json. */
     marcasCitadas: ["Feline", "Shoulder", "Dress To", "Animale Jeans", "Cantão"],
     colecoes: [
       { id: "desfile", nome: "Desfile" },

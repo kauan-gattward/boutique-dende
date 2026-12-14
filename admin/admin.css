@@ -93,6 +93,7 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
   top: var(--faixa);
   z-index: 20;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.6rem;
   padding: 0.55rem 1rem;
@@ -142,6 +143,16 @@ td img { width: 48px; height: 64px; object-fit: cover; border-radius: 8px; }
 .selo.entregue { background: var(--sand); color: var(--ink); }
 .grafico { background: #fff; border-radius: 16px; padding: 0.8rem; }
 .grafico svg { width: 100%; height: auto; display: block; }
+.abas { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.4rem 0 0.2rem; }
+.abas .btn[aria-selected="true"] { background: linear-gradient(135deg, var(--terra), var(--wine)); color: #fff; border-color: transparent; }
+.item-admin { background: #fff; border-radius: 16px; padding: 0.75rem; margin: 0 0 0.65rem; }
+.item-topo { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; gap: 0.6rem; align-items: center; }
+.item-topo img { width: 48px; height: 64px; object-fit: cover; border-radius: 8px; }
+.item-topo p { margin: 0; }
+.linha-var { display: flex; flex-wrap: wrap; gap: 0.35rem 0.75rem; align-items: center; padding: 0.55rem 0; border-top: 1px solid var(--line); }
+.linha-var .sku { font-weight: 500; overflow-wrap: anywhere; }
+.item-admin.alerta { box-shadow: inset 3px 0 0 var(--terra); }
+h3 { font-family: var(--serif); color: var(--wine); margin: 0 0 0.3rem; font-size: 1.5rem; }
 .lista-pedidos { display: grid; gap: 0.55rem; }
 .pedido { display: grid; grid-template-columns: 1fr auto; gap: 0.3rem 0.8rem; background: #fff; border-radius: 14px; padding: 0.75rem 0.8rem; }
 .modal { position: fixed; inset: 0; z-index: 50; background: rgba(58, 33, 24, 0.46); display: none; place-items: center; padding: 1rem; }
@@ -158,8 +169,6 @@ td img { width: 48px; height: 64px; object-fit: cover; border-radius: 8px; }
   td[data-rotulo]::before { content: attr(data-rotulo); display: block; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--terra); }
 }
 @media (min-width: 1024px) {
-  .admin-shell { grid-template-columns: 220px 1fr; align-items: start; }
-  .admin-side { display: flex; flex-direction: column; position: sticky; top: calc(var(--faixa) + 4.2rem); padding: 1rem; }
-  .menu-admin { display: none; }
+  .admin-shell { grid-template-columns: 1fr; }
   .cards { grid-template-columns: repeat(4, 1fr); }
 }
