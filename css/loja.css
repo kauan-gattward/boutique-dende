@@ -934,3 +934,17 @@ textarea { min-height: 120px; resize: vertical; }
     scroll-behavior: auto !important;
   }
 }
+
+/* CEP: empilha campo e botão quando a coluna é estreita (ex.: carrinho no tablet) */
+.bloco-frete { container-type: inline-size; }
+.cep-linha input { width: 100%; min-width: 10ch; }
+@container (max-width: 30rem) {
+  .cep-linha { grid-template-columns: 1fr; }
+  .cep-linha .btn { width: 100%; }
+}
+@supports not (container-type: inline-size) {
+  @media (min-width: 768px) and (max-width: 1279px) {
+    .cep-linha { grid-template-columns: 1fr; }
+    .cep-linha .btn { width: 100%; }
+  }
+}
